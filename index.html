@@ -8,7 +8,7 @@
 <meta property="og:description" content="KBL 직관일기 · 경기 캘린더 · 크블뉴스">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23e8601c' stroke='%237a2e0c'/%3E%3Cpath d='M1 12h22M12 1v22M4.6 4.2c3.3 3.3 3.3 12.3 0 15.6M19.4 4.2c-3.3 3.3-3.3 12.3 0 15.6' fill='none' stroke='%237a2e0c' stroke-width='1.2'/%3E%3C/svg%3E">
 <title>농땡이 · KBL 직관일기</title>
-<link rel="preload" href="fonts/KBLJump_R.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preload" href="fonts/KBLJump_EB_Condensed.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"KBL Jump";src:url(fonts/KBLJump_R.woff2) format("woff2");font-weight:400 500;font-display:swap}
@@ -24,7 +24,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f1f1ef);--mute:light-dark(#6b6b68,#a4a4a0);--line:light-dark(#e6e5e1,#2c2c2a);--panel:light-dark(#f6f5f2,#1b1b1a);--acc:#e8601c;--acc-ink:light-dark(#b8440c,#ff9a5c);--win:light-dark(#17663e,#6fd39d);--loss:light-dark(#a8261c,#ff8a80);--winbg:light-dark(#e3f3ea,#163325);--lossbg:light-dark(#fbe7e5,#3a1916);--red:light-dark(#d2322a,#ff6e62);--redbg:light-dark(#fdebea,#3a1714);--paper:light-dark(#fffdf8,#1d1b18)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "KBL Jump",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Pretendard Variable",Pretendard,system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.01em;word-break:keep-all;-webkit-font-smoothing:antialiased;overflow-x:clip}
 .num{font-family:"KBL Jump Condensed","KBL Jump",sans-serif;font-weight:400;font-variant-numeric:tabular-nums}
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .top .in{position:relative;max-width:860px;margin:0 auto;padding:12px max(5vw,16px) 0;display:flex;flex-wrap:wrap;align-items:end;gap:4px 18px}
@@ -39,8 +39,8 @@ nav a[aria-current=page]{color:var(--ink);border-color:var(--acc)}
 main{max-width:860px;margin:0 auto;padding:clamp(20px,3vw,36px) max(5vw,16px) 64px}
 section[hidden]{display:none}
 h1{font-family:"KBL Court","KBL Jump",sans-serif;font-weight:400;font-size:clamp(30px,5vw,40px);line-height:1.05;margin:0 0 6px;letter-spacing:-.02em;text-wrap:balance}
-h2{font-family:"KBL Jump Extended","KBL Jump",sans-serif;font-weight:400;font-size:19px;margin:32px 0 12px;display:flex;align-items:center;gap:10px}h2::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--line),transparent)}h2 .ballico{width:20px;height:20px}
-.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+h2{font-weight:600;font-size:19px;letter-spacing:-.02em;margin:32px 0 12px;display:flex;align-items:center;gap:10px}h2::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--line),transparent)}h2 .ballico{width:20px;height:20px}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px;font-weight:300}
 label,.lbl{font-size:14px;color:var(--mute)}
 select,input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -52,20 +52,20 @@ select,input,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
 .teampick select{width:auto;min-width:180px}
 .board{position:relative;overflow:hidden;background:var(--panel);border-radius:18px;padding:clamp(18px,3vw,28px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .board .cell{position:relative;display:grid;gap:6px;align-content:start}
-.big{font-size:clamp(56px,11vw,96px);line-height:.9;font-weight:700}
+.big{font-size:clamp(56px,11vw,96px);line-height:.9;font-weight:600}
 .big small{font-size:.45em;font-weight:500;margin-left:2px}.cap b{color:var(--ink)}
-.cap{font-size:14px;color:var(--mute)}
+.cap{font-size:14px;color:var(--mute);font-weight:300}
 .bar{height:8px;border-radius:4px;background:light-dark(#e0dcd5,#333);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .5s}
 .bar.alt i{background:var(--ink)}
 .games{display:grid;gap:8px}
 .g{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
-.g .dt{font-size:22px;font-weight:700;line-height:1}.g .dt small{display:block;font:13px "KBL Jump",sans-serif;color:var(--mute);margin-top:3px}
-.g .vs{font-weight:500}.g .ar{font-size:13px;color:var(--mute)}
-.g .rs{font-size:22px;font-weight:700;white-space:nowrap;text-align:right}
-.badge{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap;display:inline-block}
+.g .dt{font-size:22px;font-weight:600;line-height:1}.g .dt small{display:block;font:300 13px "Pretendard Variable",Pretendard,system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--mute);margin-top:3px}
+.g .vs{font-weight:500}.g .ar{font-size:13px;color:var(--mute);font-weight:300}
+.g .rs{font-size:22px;font-weight:600;white-space:nowrap;text-align:right}
+.badge{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;white-space:nowrap;display:inline-block}
 .badge.W{background:var(--redbg);color:var(--red)}.badge.L{background:var(--ink);color:var(--bg)}.badge.N{background:var(--panel);color:var(--mute)}
-.stamp{font-size:11px;font-weight:700;color:var(--acc-ink);border:1.5px solid var(--acc);border-radius:4px;padding:0 5px;transform:rotate(-6deg);display:inline-block;white-space:nowrap}
+.stamp{font-size:11px;font-weight:600;color:var(--acc-ink);border:1.5px solid var(--acc);border-radius:4px;padding:0 5px;transform:rotate(-6deg);display:inline-block;white-space:nowrap}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
 th{font-size:13px;color:var(--mute);font-weight:500}
@@ -78,7 +78,7 @@ th:nth-child(2),td:nth-child(2){text-align:left}
 @keyframes bnc{0%{transform:translateY(-10px)}60%{transform:translateY(0) scaleY(.85)}100%{transform:none}}
 @media(prefers-reduced-motion:reduce){.hb .hw{animation:none}}
 .hs{text-align:right;white-space:nowrap;font-size:17px}.hs b.up{color:var(--red)}.hn{font-size:13px;color:var(--mute);text-align:right;white-space:nowrap}
-tr.me td{background:light-dark(#fdf0e8,#2a1d15);font-weight:700}
+tr.me td{background:light-dark(#fdf0e8,#2a1d15);font-weight:600}
 .empty{border:1px dashed var(--line);border-radius:14px;padding:26px 18px;text-align:center;color:var(--mute)}.empty::before{content:"";display:block;width:26px;height:26px;margin:0 auto 8px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f08a4b,#e8601c 60%,#b8440c);opacity:.55}
 /* calendar */
 .calhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 12px}
@@ -90,12 +90,12 @@ button.day{cursor:pointer}
 .day.out{visibility:hidden}
 .day{position:relative}.day .n{font-size:13px;color:var(--mute)}.day .sticker{position:absolute;right:3px;top:3px;width:18px;height:18px}
 .day .op.hm{color:var(--red)}.day .op.aw{color:var(--ink)}
-.day .tg{display:flex;gap:2px;flex-wrap:wrap}.day .tg i{font-style:normal;font-size:11px;font-weight:700;line-height:1;padding:2px 4px;border-radius:4px;white-space:nowrap}
+.day .tg{display:flex;gap:2px;flex-wrap:wrap}.day .tg i{font-style:normal;font-size:11px;font-weight:600;line-height:1;padding:2px 4px;border-radius:4px;white-space:nowrap}
 .day .ha.hm{background:var(--redbg);color:var(--red)}.day .ha.aw{background:var(--panel);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
 .day .wl.W{background:var(--red);color:#fff}.day .wl.L{background:var(--ink);color:var(--bg)}
 .day .tm{font-size:12px;color:var(--mute)}
-.day .op{font-size:13px;font-weight:700;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.day .sc{font-size:15px;font-weight:700;line-height:1}
+.day .op{font-size:13px;font-weight:600;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.day .sc{font-size:15px;font-weight:600;line-height:1}
 .day .sc.W{color:var(--red)}.day .sc.L{color:var(--ink)}
 .day.today{outline:2px solid var(--ink);outline-offset:-2px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:10px;align-items:center}
@@ -107,13 +107,13 @@ button.day{cursor:pointer}
 .tmain{border-radius:16px 0 0 16px;-webkit-mask:radial-gradient(circle 13px at 100% 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 13px at 100% 100%,#0000 98%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 13px at 100% 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 13px at 100% 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
 .tstub{border-radius:0 16px 16px 0;border-left:2px dashed var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:20px 10px;text-align:center;-webkit-mask:radial-gradient(circle 13px at 0 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 13px at 0 100%,#0000 98%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 13px at 0 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 13px at 0 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
 .thead{display:flex;align-items:center;gap:8px;background:var(--acc);color:#fff;padding:12px 18px;border-radius:16px 0 0 0}
-.thead .num{font-size:22px;font-weight:700;letter-spacing:.04em}
+.thead .num{font-size:22px;font-weight:600;letter-spacing:.04em}
 .thead .ballico{width:20px;height:20px}
 .tfields{display:grid;gap:14px;padding:18px}
 .tstub .sl{font:12px "KBL Jump Condensed",sans-serif;letter-spacing:.12em;color:var(--acc-ink)}
 .tstub #sDate{font-size:34px;line-height:1}.tstub .sm{font-size:13px;color:var(--mute)}
-.tstub .sv{font-size:14px;font-weight:700;margin-top:8px;word-break:keep-all}
-.tstub .ss{font-size:26px}.tstub .sr{font-size:13px;font-weight:700;color:var(--red);min-height:1.2em}
+.tstub .sv{font-size:14px;font-weight:600;margin-top:8px;word-break:keep-all}
+.tstub .ss{font-size:26px}.tstub .sr{font-size:13px;font-weight:600;color:var(--red);min-height:1.2em}
 .tstub .bars{display:block;width:80%;height:34px;margin-top:10px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 13px);opacity:.75}
 @media(max-width:600px){.tform{grid-template-columns:minmax(0,1fr)}.tmain{border-radius:16px 16px 0 0;-webkit-mask:radial-gradient(circle 13px at 0 100%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 13px at 100% 100%,#0000 98%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 13px at 0 100%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 13px at 100% 100%,#0000 98%,#000) right/51% 100% no-repeat}.thead{border-radius:16px 16px 0 0}.tstub{border-radius:0 0 16px 16px;border-left:0;border-top:2px dashed var(--line);flex-direction:row;flex-wrap:wrap;gap:4px 12px;-webkit-mask:radial-gradient(circle 13px at 0 0,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 13px at 100% 0,#0000 98%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 13px at 0 0,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 13px at 100% 0,#0000 98%,#000) right/51% 100% no-repeat}.tstub .bars{width:100%;height:26px;margin-top:4px}.tstub .sl{width:100%}}
 .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -156,11 +156,11 @@ button.day{cursor:pointer}
 .tkd{border:0}
 .tk{display:grid;grid-template-columns:92px minmax(0,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .tk .stub{border-right:2px dashed var(--line);padding:14px 8px;display:grid;align-content:center;justify-items:center;text-align:center;background:var(--panel)}
-.tk .stub .d{font-size:32px;font-weight:700;line-height:1}
+.tk .stub .d{font-size:32px;font-weight:600;line-height:1}
 .tk .stub small{font-size:13px;color:var(--mute);white-space:nowrap}
 .tk .body{padding:14px 16px;display:grid;gap:8px}
 .mt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
-.mt .teams{font-weight:700;font-size:17px}.mt .sc{font-size:26px;font-weight:700;white-space:nowrap}
+.mt .teams{font-weight:600;font-size:17px}.mt .sc{font-size:26px;font-weight:600;white-space:nowrap}
 .meta{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 14px}
 .meta .st{color:var(--acc-ink);letter-spacing:1px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
@@ -229,32 +229,43 @@ button.day{cursor:pointer}
 .mbox{position:relative;background:var(--bg);border-radius:20px;width:min(560px,100%);max-height:88vh;overflow:auto;padding:22px 18px 20px}
 @media(min-width:601px){.modal{align-items:center}}
 .mclose{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:var(--panel);color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
-.mdate{font-size:30px;font-weight:700;margin:0 0 14px}.mdate small{font:15px "KBL Jump",sans-serif;color:var(--mute);margin-left:6px}
+.mdate{font-size:30px;font-weight:600;margin:0 0 14px}.mdate small{font:300 15px "Pretendard Variable",Pretendard,system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--mute);margin-left:6px}
 /* news */
 .tabs{display:flex;border-bottom:1px solid var(--line);margin-bottom:14px}.tabs button{font:inherit;font-weight:500;flex:1;min-height:46px;background:none;border:0;border-bottom:3px solid transparent;color:var(--mute);cursor:pointer}.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--acc)}
 .players{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .pl{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:8px;align-content:start;position:relative;overflow:hidden}
 .pl .hd{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.pl b{font-size:17px}.pl .tm{font-size:13px;color:var(--mute)}
-.pl .hot{font-weight:700;font-size:16px;line-height:1.4;color:var(--acc-ink);text-wrap:balance}
-.pl .story{margin:0;font-size:15px;line-height:1.6}
+.pl .hot{font-weight:600;font-size:16px;line-height:1.4;color:var(--acc-ink);text-wrap:balance}
+.pl .story{margin:0;font-size:15px;line-height:1.65;font-weight:350}
 .pl .box{font-size:14px;background:var(--panel);border-radius:8px;padding:6px 10px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
-.pl .box .num{font-size:17px;font-weight:700}
+.pl .box .num{font-size:17px;font-weight:600}
 .pl .ft{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--mute);align-items:center}
 .pl .ft a{color:var(--acc-ink)}
 .pl.mine{border-color:var(--acc);border-width:2px}
 .pl.cold{background:light-dark(#f6f7f9,#1a1c1f)}.pl.cold .hot{color:light-dark(#3d4a5c,#a9b8cc)}.pl.cold .box{background:light-dark(#eceff3,#24272b)}
 .pl.cold.mine{border-color:light-dark(#3d4a5c,#a9b8cc)}.pl.cold.mine::after{background:light-dark(#3d4a5c,#a9b8cc);color:var(--bg)}
-.pl .stt{font-size:12px;font-weight:700;color:light-dark(#3d4a5c,#a9b8cc);border:1px solid currentColor;border-radius:999px;padding:0 8px}
+.pl .stt{font-size:12px;font-weight:600;color:light-dark(#3d4a5c,#a9b8cc);border:1px solid currentColor;border-radius:999px;padding:0 8px}
 .pl.mine .stt{margin-right:64px}
 .btn.more{display:block;margin:12px auto 0}.btn.more[hidden]{display:none}
-.pl.mine::after{content:"우리 팀";position:absolute;top:12px;right:12px;font-size:12px;font-weight:700;color:#fff;background:var(--acc);border-radius:999px;padding:1px 8px}
+.pl.mine::after{content:"우리 팀";position:absolute;top:12px;right:12px;font-size:12px;font-weight:600;color:#fff;background:var(--acc);border-radius:999px;padding:1px 8px}
 .news{display:grid;gap:12px}
 .nw{border-bottom:1px solid var(--line);padding:4px 0 14px;display:grid;gap:4px}
 .nw .k{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--mute)}
-.nw .kind{font-weight:700;color:var(--ink);background:var(--panel);border-radius:4px;padding:1px 7px}
+.nw .kind{font-weight:600;color:var(--ink);background:var(--panel);border-radius:4px;padding:1px 7px}
 .nw h3{margin:0;font-size:17px;line-height:1.4}
-.nw p{margin:0;color:var(--ink)}
+.nw p{margin:0;color:var(--ink);font-weight:350;line-height:1.65}
 .nw a{color:var(--acc-ink);font-size:14px}
+b,strong,h3,th{font-weight:600}
+/* 어제 리그 결과 */
+.yday{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px}
+.ym{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:4px;background:var(--bg)}
+.ym.mine{border-color:var(--acc);border-width:2px;padding:9px 11px}
+.ym .tr{display:flex;justify-content:space-between;align-items:baseline;gap:8px;color:var(--mute);font-weight:300}
+.ym .tr.w{color:var(--ink);font-weight:600}
+.ym .tr .num{font-size:22px;line-height:1.1}
+.ym .tr small{font-size:11px;color:var(--mute);font-weight:400;margin-left:4px}
+.ym .meta{font-size:12px;color:var(--mute);font-weight:300;border-top:1px dashed var(--line);padding-top:5px;margin-top:2px}
+.ysub{display:flex;align-items:baseline;gap:8px;margin:-4px 0 10px;font-size:14px;color:var(--mute);font-weight:300}
 .status{font-size:13px;color:var(--mute);margin:20px 0 0}
 @media(max-width:600px){.board{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.minis{grid-template-columns:repeat(2,minmax(0,1fr))}.players{grid-template-columns:minmax(0,1fr)}.tk{grid-template-columns:74px minmax(0,1fr)}.day{min-height:70px;padding:3px}.day .op{font-size:11px;white-space:normal;overflow-wrap:anywhere;letter-spacing:-.03em}.top .in{gap:0 12px}nav{flex-basis:100%}nav a{padding:8px 10px 10px}.logo{padding-bottom:0}.day .sc{font-size:13px}.g{grid-template-columns:58px minmax(0,1fr) auto}th:nth-child(6),td:nth-child(6){display:none}}
 @media(prefers-reduced-motion:reduce){.bar i{transition:none}}
@@ -294,6 +305,9 @@ button.day{cursor:pointer}
       <span class="cap" id="tCap">응원팀을 고르면 보여요</span>
     </div>
   </div>
+  <h2 id="ydTitle">어제 리그 결과</h2>
+  <p class="ysub" id="ydSub"></p>
+  <div class="yday" id="yday"></div>
   <h2>다가오는 경기</h2>
   <div class="games" id="upcoming"></div>
   <h2>최근 결과</h2>
@@ -474,12 +488,25 @@ function renderHome(){
   const rows=league.standings?.rows||[];const me=rows.find(r=>r.team===myTeam);
   if(myTeam&&me){$('tLbl').textContent=`${TN[myTeam]} 시즌 승률`;const p=me.w+me.l?me.w/(me.w+me.l):0;$('tPct').innerHTML=`${(p*100).toFixed(1)}<small>%</small>`;$('tBar').style.width=(p*100).toFixed(1)+'%';$('tCap').innerHTML=`<b>${esc(me.w)}승 ${esc(me.l)}패</b> · ${esc(me.rank)}위 · 1위와 ${esc(me.gb)}경기 차`}
   else{$('tLbl').textContent='팀 시즌 승률';$('tPct').textContent='-';$('tBar').style.width='0';$('tCap').textContent=myTeam?'순위 정보를 불러오는 중이에요':'응원팀을 고르면 보여요'}
-  renderH2H(rows);
+  renderH2H(rows);renderYday();
   const gs=myTeam?allGames().filter(g=>g.home===myTeam||g.away===myTeam):[];
   const up=gs.filter(g=>!played(g)&&g.d>=today).slice(0,4),rc=gs.filter(played).slice(-4).reverse();
   $('upcoming').innerHTML=up.length?up.map(g=>gameRow(g,myTeam)).join(''):`<div class="empty">${myTeam?'예정된 경기 정보가 아직 없어요.':'응원팀을 고르면 다음 경기를 보여드려요.'}</div>`;
   $('recent').innerHTML=rc.length?rc.map(g=>gameRow(g,myTeam)).join(''):`<div class="empty">${myTeam?'최근 경기 결과가 없어요.':'응원팀을 고르면 최근 결과를 보여드려요.'}</div>`;
   $('standings').tBodies[0].innerHTML=rows.length?rows.map(r=>`<tr class="${r.team===myTeam?'me':''}"><td class="num">${esc(r.rank)}</td><td>${esc(TN[r.team]||r.team)}</td><td class="num">${esc(r.w)}</td><td class="num">${esc(r.l)}</td><td class="num">${(r.w+r.l?r.w/(r.w+r.l):0).toFixed(3)}</td><td class="num">${esc(r.gb)}</td></tr>`).join(''):`<tr><td colspan="6" style="text-align:center;color:var(--mute)">순위 정보를 불러오는 중이에요</td></tr>`;
+}
+
+function renderYday(){
+  const all=allGames(),yd=new Date(Date.parse(today+'T00:00:00Z')-864e5).toISOString().slice(0,10);
+  let day=yd,gs=all.filter(g=>g.d===yd);
+  if(!gs.length){const past=all.filter(g=>g.d<today&&played(g));day=past.length?past[past.length-1].d:null;gs=day?all.filter(g=>g.d===day):[]}
+  $('ydTitle').textContent=day===yd?'어제 리그 결과':'지난 경기일 결과';
+  $('ydSub').textContent=day?`${fmtMD(day)} (${dow(day)}) · ${gs.length}경기${day===yd?'':' · 어제는 경기가 없었어요'}`:'';
+  if(!gs.length){$('yday').innerHTML='<div class="empty">아직 끝난 경기가 없어요.</div>';return}
+  const row=(k,sc,win,home)=>`<div class="tr${win?' w':''}"><span>${esc(TS[k])}${home?'<small>홈</small>':''}</span><span class="num">${sc??'-'}</span></div>`;
+  $('yday').innerHTML=gs.map(g=>{const p=played(g),hw=p&&g.hs>g.as,aw=p&&g.as>g.hs,mine=myTeam&&(g.home===myTeam||g.away===myTeam);
+    let note='';if(mine&&p){const r=teamResult(g,myTeam);note=` · <b style="color:${r==='W'?'var(--red)':'var(--ink)'}">${r==='W'?'우리 팀 승':'우리 팀 패'}</b>`}
+    return `<div class="ym${mine?' mine':''}">${row(g.away,p?g.as:null,aw,false)}${row(g.home,p?g.hs:null,hw,true)}<div class="meta">${p?'경기 종료':'결과 집계 중'} · ${esc(g.arena||'')}${note}</div></div>`}).join('');
 }
 
 function renderH2H(rows){
