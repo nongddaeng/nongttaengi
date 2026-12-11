@@ -1,1 +1,1677 @@
-{"meta": {"season": "2026-27", "updatedAt": "2026-12-10 22:55"}, "standings": {"asOf": "2026-12-10", "rows": [{"gb": 0, "l": 5, "rank": 1, "team": "jkj", "w": 14}, {"gb": 0.5, "l": 5, "rank": 2, "team": "samsung", "w": 13}, {"gb": 4.5, "l": 9, "rank": 3, "team": "kogas", "w": 9}, {"gb": 4.5, "l": 8, "rank": 3, "team": "sk", "w": 8}, {"gb": 5, "l": 10, "rank": 5, "team": "kcc", "w": 9}, {"gb": 5, "l": 10, "rank": 5, "team": "lg", "w": 9}, {"gb": 5, "l": 10, "rank": 5, "team": "db", "w": 9}, {"gb": 5.5, "l": 10, "rank": 8, "team": "sono", "w": 8}, {"gb": 5.5, "l": 10, "rank": 8, "team": "kt", "w": 8}, {"gb": 9.5, "l": 14, "rank": 10, "team": "mobis", "w": 4}]}, "news": {"asOf": "2026-12-10", "cold": [{"cold": "추격 중 5반칙 퇴장", "date": "2026-12-10", "last": {"line": "19점 8리바 3어시", "when": "12.10 @가스공사 패"}, "name": "헨리 엘런슨", "source": "톱스타뉴스", "status": "5반칙 퇴장", "story": "19점 8리바운드로 3쿼터 역전에 힘을 보탰지만 4쿼터 6분여를 남기고 5반칙으로 벤치로 물러났다. 골밑 기둥이 빠진 DB는 끝내 5점 차를 넘지 못해, 다음 삼성전에서 파울 관리가 숙제로 남았다.", "team": "db", "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298394"}, {"cold": "무릎 통증으로 들것에 실려", "date": "2026-12-08", "last": {"line": "2쿼터 부상 이탈", "when": "12.08 vs 현대모비스 승"}, "name": "변준형", "source": "점프볼", "status": "부상 · 검진 예정", "story": "현대모비스전 2쿼터 리바운드 다툼 중 동료와 부딪혀 무릎을 다쳤고 다시 코트에 서지 못했다. 9일 병원 검진 결과에 따라 결장 기간이 정해질 예정이라 큰 부상이 아니길 바라는 마음이다.", "team": "jkj", "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614780877373"}, {"cold": "허벅지 부상, 복귀 미뤄져", "date": "2026-12-07", "last": {"line": "결장", "when": "12.07 @LG 패"}, "name": "에디 다니엘", "source": "점프볼", "status": "부상 · 재활 중", "story": "LG 원정에도 안영준, 김형빈, 톨렌티노와 함께 명단에서 빠졌다. 주축이 대거 빠진 SK는 24점 차로 크게 졌고, 그의 복귀가 반등의 열쇠가 될 전망이다.", "team": "sk", "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614451964317"}, {"cold": "35점 뒤 5반칙 퇴장", "date": "2026-12-06", "last": {"line": "35점 9리바", "when": "12.06 vs KCC 패"}, "name": "패리스 배스", "source": "바스켓코리아", "status": "5반칙 퇴장", "story": "35점 9리바운드로 KCC를 몰아붙였지만, 1점 앞선 종료 39.8초 전 5반칙으로 물러났고 팀은 연장 끝에 1점 차로 졌다. 득점력은 여전한 만큼 파울 관리가 다음 과제다.", "team": "kt", "url": "https://basketkorea.com/news/newsview.php?ncode=1065595464303948"}, {"cold": "근육 이상, 조심스러운 기용", "date": "2026-12-05", "last": {"line": "출전 시간 조절", "when": "12.05 vs SK 패"}, "name": "정효근", "source": "점프볼", "status": "컨디션 관리", "story": "이규섭 감독이 근육 쪽에 이상이 있어 출전 시간을 조절하고 있다고 밝혔다. 3연패에 빠진 DB로선 6일 현대모비스전까지 몸 상태를 지켜봐야 한다.", "team": "db", "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065607740645249"}, {"cold": "무릎 연골 손상으로 결장", "date": "2026-12-05", "name": "안영준", "source": "스페셜타임스", "status": "부상 · 재활 중", "story": "무릎 연골 손상으로 DB 원정에도 나서지 못했다. 팀은 연승으로 버티고 있어 서두르지 않고 회복에 집중할 수 있는 상황이다.", "team": "sk", "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494561"}, {"cold": "1순위 데뷔전, 슛 감각은 아직", "date": "2026-12-04", "last": {"line": "2점 3리바 1블록", "when": "12.04 vs 현대모비스 승"}, "name": "이동근", "source": "톱스타뉴스", "status": "적응 중", "story": "프로 첫 경기에서 약 11분을 뛰며 야투 5개를 놓쳤지만, 종료 직전 골밑 득점으로 첫 점수를 신고했다. 수비와 리바운드에서는 가능성을 보여 적응이 관건이다.", "team": "kt", "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293615"}], "items": [{"date": "2026-12-10", "kind": "경기", "source": "톱스타뉴스", "summary": "가스공사가 대구 홈에서 DB를 86-81로 누르고 9승 9패로 SK와 공동 3위가 됐다. 3쿼터 실책이 쏟아지며 역전을 허용했지만 라건아(25점 11리바운드)가 4쿼터를 지배했고, DB는 LG·KCC와 공동 5위로 밀렸다.", "teams": ["kogas", "db", "sk", "lg", "kcc"], "title": "가스공사, DB 잡고 3연승·공동 3위", "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298394"}, {"date": "2026-12-09", "kind": "경기", "source": "서플(이투데이)", "summary": "KCC가 잠실 원정에서 삼성을 86-78로 꺾고 9승 10패, LG와 공동 5위가 됐다. 허훈 26점, 숀 롱 20점 16리바운드가 승리를 합작했고, 2연패에 빠진 삼성은 정관장에 0.5경기 뒤진 2위로 내려앉았다.", "teams": ["kcc", "samsung", "jkj", "lg"], "title": "KCC, 삼성 잡고 2연승…선두는 정관장", "url": "https://supple.kr/news/cmxg3ism7iukfffe8kuoipaqt"}, {"date": "2026-12-08", "kind": "경기", "source": "뉴스1", "summary": "정관장이 1쿼터부터 24-11로 앞서 나간 끝에 현대모비스를 86-70으로 눌렀다. 현대모비스전 10연승이자 2연승으로 14승 5패가 돼 삼성과 승차가 없어졌지만 승률에서 밀려 2위다. 현대모비스는 스펠맨이 빠진 채 4연패에 빠지며 최하위에 머물렀다.", "teams": ["jkj", "mobis", "samsung"], "title": "정관장, 현대모비스 완파하고 선두 삼성과 승차 0", "url": "https://www.news1.kr/sports/basketball/6380374"}, {"date": "2026-12-07", "kind": "경기", "source": "점프볼", "summary": "LG가 창원 홈에서 SK를 85-61로 눌렀다. 굿윈 21점, 마레이 14점 14리바운드, 양준석·유기상이 3점 3개씩을 보탰고, LG는 9승 10패로 단독 5위가 됐다. 안영준·다니엘 등이 빠진 SK는 8승 8패로 DB와 공동 3위.", "teams": ["lg", "sk", "db"], "title": "LG, 주축 빠진 SK 24점 차 완파", "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614451964317"}, {"date": "2026-12-06", "kind": "경기", "source": "뉴스1", "summary": "KCC가 수원에서 연장 끝에 KT를 102-101로 꺾고 2연패를 끊었다. 루이스 킹 35점, 허웅 23점, 허훈 14점 10어시스트가 힘을 모았고, 두 팀은 LG·소노와 함께 8승 10패 공동 6위가 됐다.", "teams": ["kcc", "kt", "lg", "sono"], "title": "KCC, 연장 접전 끝에 KT 1점 차 제압", "url": "https://www.news1.kr/sports/basketball/6377656"}, {"date": "2026-12-06", "kind": "경기", "source": "천지일보", "summary": "가스공사가 대구에서 삼성을 82-69로 눌렀다. 신인 이주영이 18점으로 깜짝 활약했고, 삼성은 13승 4패가 되며 2위 정관장과 승차가 0.5경기로 줄었다.", "teams": ["kogas", "samsung", "jkj", "sk"], "title": "가스공사, 선두 삼성 잡고 2연승", "url": "https://www.newscj.com/news/articleView.html?idxno=3455135"}, {"date": "2026-12-06", "kind": "경기", "source": "강원일보", "summary": "DB가 원주에서 현대모비스를 79-74로 이기고 3연패에서 벗어났다. 3쿼터 해먼즈의 연속 득점과 엘런슨의 막판 득점이 컸고, 현대모비스는 4승 13패로 최하위에 머물렀다.", "teams": ["db", "mobis"], "title": "DB, 현대모비스 꺾고 단독 4위", "url": "https://kwnews.co.kr/article/20261206501216"}, {"date": "2026-12-05", "kind": "경기", "source": "스포츠경향", "summary": "정관장이 고양 원정에서 91-68로 이기며 전날 패배를 바로 털어냈다. 변준형이 야투 9/10으로 21점을 올렸고, 13승 5패로 선두 삼성을 1경기 차로 쫓았다.", "teams": ["jkj", "sono", "samsung"], "title": "정관장, 소노 4연승 끊고 23점 차 대승", "url": "https://sports.khan.co.kr/article/202612051619003/"}, {"date": "2026-12-05", "kind": "경기", "source": "스페셜타임스", "summary": "2점 뒤진 채 4쿼터를 맞은 SK가 DB를 82-65로 꺾었다. 워니 28점, 힉스 22점 12리바운드로 원정 연패를 끊었고, DB는 3연패에 빠졌다.", "teams": ["sk", "db"], "title": "SK, 4쿼터 26-7로 DB 뒤집고 단독 3위", "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494561"}, {"date": "2026-12-05", "kind": "경기", "source": "스페셜타임스", "summary": "가스공사가 창원에서 LG를 73-58로 제압했다. 알루마가 25점 10리바운드, 라건아가 12점 11리바운드로 골밑을 장악했고 LG는 공동 6위로 내려앉았다.", "teams": ["kogas", "lg"], "title": "가스공사, LG 원정서 3연패 탈출", "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494561"}, {"date": "2026-12-04", "kind": "경기", "source": "일간스포츠", "summary": "전반을 17점 뒤진 삼성이 3쿼터부터 추격해 종료 직전 신동혁의 결승 득점으로 94-93 역전승을 거뒀다. 삼성은 13승 3패로 선두를 지켰고, KCC는 2연패로 8위.", "teams": ["samsung", "kcc"], "title": "삼성, 25점 차 뒤집고 KCC에 1점 차 승", "url": "https://isplus.com/article/view/isp202612040201"}, {"date": "2026-12-04", "kind": "경기", "source": "톱스타뉴스", "summary": "KT가 배스 30점, 포터 17점 16리바운드를 앞세워 현대모비스를 85-69로 눌렀다. 2연승의 KT는 8승 9패로 LG·소노와 공동 5위, 현대모비스는 4승 12패로 최하위에 머물렀다.", "teams": ["kt", "mobis", "lg", "sono"], "title": "KT, 현대모비스 꺾고 공동 5위로", "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293615"}, {"date": "2026-12-04", "kind": "드래프트", "source": "스포츠경향", "summary": "KT가 1순위로 뽑은 이동근이 현대모비스전에서 데뷔했다. 약 11분 동안 2점 3리바운드를 기록했고, 경기 막판 골밑 득점으로 프로 첫 점수를 올렸다.", "teams": ["kt", "mobis"], "title": "1순위 이동근, 프로 데뷔전 첫 득점", "url": "https://sports.khan.co.kr/article/202612042057003/"}, {"date": "2026-12-03", "kind": "경기", "source": "바스켓코리아", "summary": "소노가 3쿼터 한때 15점 차로 끌려가다 4쿼터에 따라붙고 연장에서 10-2로 앞서 81-73으로 이겼다. 4연승을 달린 소노는 8승 9패로 공동 5위, SK는 7승 7패로 DB와 공동 3위가 됐다.", "teams": ["sono", "sk", "db"], "title": "소노, 15점 차 뒤집고 연장서 SK 제압", "url": "https://basketkorea.com/news/newsview.php?ncode=1065614671290856"}, {"date": "2026-12-03", "kind": "경기", "source": "스타뉴스", "summary": "LG가 양준석·양홍석의 4쿼터 활약으로 정관장을 82-79로 꺾었다. 정관장은 12승 5패가 되며 선두 삼성과 1경기 차로 벌어졌고, LG는 8승 9패로 공동 5위.", "teams": ["lg", "jkj", "samsung"], "title": "LG, 정관장 연승 6에서 멈춰 세웠다", "url": "https://www.starnewskorea.com/sports/2026/12/03/2026120317345166824"}], "players": [{"date": "2026-12-10", "hot": "25-11, 쐐기 3점까지", "label": "DB전 양 팀 최다 득점", "last": {"line": "25점 11리바 3어시 2스틸", "when": "12.10 vs DB 승"}, "name": "라건아", "source": "톱스타뉴스", "stat": "25", "story": "DB가 3쿼터 16연속 득점으로 뒤집자 4쿼터 골밑 연속 득점으로 다시 달아났고, 종료 2분 37초 전 3점으로 승부를 갈랐다. 가스공사는 86-81로 이겨 3연승과 함께 공동 3위로 뛰어올랐다.", "team": "kogas", "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298394"}, {"date": "2026-12-10", "hot": "1쿼터 11점, 신인의 기선제압", "label": "DB전 팀 최다 어시스트", "last": {"line": "12점 7어시 4리바 2스틸", "when": "12.10 vs DB 승"}, "name": "이주영", "source": "점프볼", "stat": "7", "story": "1쿼터에만 11점을 몰아치며 초반 리드를 만들었고, 경기 내내 7어시스트로 공격을 지휘했다. 데뷔 무렵 말을 듣지 않던 3점도 이날은 3개나 꽂혔다.", "team": "kogas", "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614731222935"}, {"date": "2026-12-09", "hot": "3점 5방, 26점으로 잠실 정복", "label": "이날 양 팀 최다 득점", "last": {"line": "26점 3점슛 5개", "when": "12.09 @삼성 승"}, "name": "허훈", "source": "서플(이투데이)", "stat": "26점", "story": "잠실 원정에서 3점슛 5개를 섞어 양 팀 최다 26점을 올렸다. 4쿼터 초반 연속 외곽포로 16점 차를 만들며 닷새 전 대역전패를 되갚는 2연승을 이끌었다.", "team": "kcc", "url": "https://supple.kr/news/cmxg3ism7iukfffe8kuoipaqt"}, {"date": "2026-12-08", "hot": "1쿼터 12점, 커리어 하이 18점", "label": "개인 최다 득점 경신", "last": {"line": "18점 4리바 · 2점슛 7/7", "when": "12.08 vs 현대모비스 승"}, "name": "박정웅", "source": "점프볼", "stat": "18", "story": "현대모비스전 1쿼터에만 12점을 몰아쳐 24-11 리드를 만들었고, 2점슛 7개를 모두 꽂으며 개인 한 경기 최다 득점을 새로 썼다. 정관장은 이 기세로 16점 차 완승을 거두고 선두 삼성과 승차를 지웠다.", "team": "jkj", "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065616158798766"}, {"date": "2026-12-08", "hot": "홀로 지킨 골밑, 25점", "label": "정관장전 양 팀 최다 득점", "last": {"line": "25점 9리바 2스틸 1블록", "when": "12.08 @정관장 패"}, "name": "제로드 존스", "source": "점프볼", "stat": "25", "story": "스펠맨의 임시 계약이 끝나고 프림도 아직 돌아오지 못해 외국인 선수 혼자 뛰었지만 25점 9리바운드로 끝까지 버텼다. 팀은 졌어도 공수 양쪽에서 가장 바빴던 선수였다.", "team": "mobis", "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065615140824000"}, {"date": "2026-12-07", "hot": "26분 21점, SK 대파 선봉", "label": "SK전 팀 최다 득점", "last": {"line": "21점 3리바 · 3점 2개", "when": "12.07 vs SK 승"}, "name": "아치 굿윈", "source": "점프볼", "stat": "21", "story": "26분만 뛰고 21점을 올리며 경기 초반부터 SK 수비를 흔들었다. LG는 24점 차 완승으로 2라운드를 마치고 단독 5위로 올라섰다.", "team": "lg", "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614451964317"}, {"date": "2026-12-06", "hot": "3점 7방, 35점 폭격", "label": "KT전 양 팀 최다 득점", "last": {"line": "35점 · 3점 7개", "when": "12.06 @KT 승"}, "name": "루이스 킹", "source": "바스켓코리아", "stat": "35", "story": "KT 원정에서 3점슛 7개를 포함해 35점을 몰아치며 연장 승부의 주포 역할을 했다. 이틀 전 25점 차 역전패의 충격을 털어 낸 1점 차 승리의 일등 공신이다.", "team": "kcc", "url": "https://basketkorea.com/news/newsview.php?ncode=1065595464303948"}, {"date": "2026-12-06", "hot": "연장 스틸, 해결사 귀환", "label": "KT전 팀 2번째 득점", "last": {"line": "23점 · 연장 속공 스틸", "when": "12.06 @KT 승"}, "name": "허웅", "source": "스포츠경향", "stat": "23", "story": "23점을 보태며 4쿼터 막판 역전 자유투 2개를 모두 넣었고, 연장에서는 스틸에 이은 속공으로 흐름을 잡았다. 동생 허훈과 함께 KCC의 2연패 탈출을 마무리했다.", "team": "kcc", "url": "https://sports.khan.co.kr/article/202612061702003/"}, {"date": "2026-12-06", "hot": "33점으로 3연패 끊었다", "label": "현대모비스전 양 팀 최다 득점", "last": {"line": "33점", "when": "12.06 vs 현대모비스 승"}, "name": "헨리 엘런슨", "source": "루키", "stat": "33", "story": "현대모비스전에서 33점을 쏟아내며 골밑을 지배했고, 막판 결정적인 득점까지 책임졌다. DB는 79-74로 이기며 3연패를 끊고 단독 4위로 올라섰다.", "team": "db", "url": "http://www.rookie.co.kr/news/articleView.html?idxno=131896"}, {"date": "2026-12-05", "hot": "야투 10개 중 9개, 소노 침몰", "label": "소노전 팀 최다 득점", "last": {"line": "21점 7리바 6어시 · 야투 9/10", "when": "12.05 @소노 승"}, "name": "변준형", "source": "스포츠경향", "stat": "21", "story": "소노 원정에서 3쿼터까지 던진 슛을 모두 넣으며 21점 7리바 6어시스트로 23점 차 대승을 지휘했다. 휴식기 이후 두 경기 연속 20점을 넘기며 정관장의 2위 수성을 이끌었다.", "team": "jkj", "url": "https://sports.khan.co.kr/article/202612051619003/"}, {"date": "2026-12-05", "hot": "25-10, 3연패 끊은 해결사", "label": "LG전 양 팀 최다 득점", "last": {"line": "25점 10리바", "when": "12.05 @LG 승"}, "name": "케베 알루마", "source": "스포츠경향", "stat": "25", "story": "창원 원정에서 25점 10리바운드로 골밑과 외곽을 오가며 LG 수비를 흔들었다. 라건아와 함께 리바운드 싸움을 압도해 가스공사의 3연패 탈출을 책임졌다.", "team": "kogas", "url": "https://sports.khan.co.kr/article/202612051619003/"}, {"date": "2026-12-05", "hot": "28점, 원정 연패 끊었다", "label": "DB전 양 팀 최다 득점", "last": {"line": "28점 7리바", "when": "12.05 @DB 승"}, "name": "자밀 워니", "source": "점프볼", "stat": "28", "story": "DB 원정에서 28점 7리바운드로 공격을 이끌며 SK의 원정 연패를 끊었다. 4쿼터 26-7 반격의 중심에 서며 팀을 단독 3위로 끌어올렸다.", "team": "sk", "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065607822407337"}, {"date": "2026-12-04", "hot": "27-10, 대역전의 엔진", "label": "KCC전 팀 최다 득점", "last": {"line": "27점 10리바 2스틸", "when": "12.04 @KCC 승"}, "name": "케렘 칸터", "source": "마이데일리", "stat": "27", "story": "1쿼터 18점 차로 밀린 경기에서 골밑을 버티며 27점 10리바운드를 쌓았고, 막판 자유투로 1점 차까지 좁혔다. 삼성은 이 승리로 단독 선두를 지켰다.", "team": "samsung", "url": "https://www.mydaily.co.kr/page/view/2026120421035575838"}, {"date": "2026-12-04", "hot": "30점 폭발, 연승 주도", "label": "현대모비스전 양 팀 최다 득점", "last": {"line": "30점 7리바 4어시 3스틸", "when": "12.04 vs 현대모비스 승"}, "name": "패리스 배스", "source": "톱스타뉴스", "stat": "30", "story": "30점 7리바운드 4어시스트 3스틸로 현대모비스를 흔들었다. 초반 10점 차 열세를 뒤집은 KT는 2연승으로 공동 5위에 올랐다.", "team": "kt", "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293615"}]}, "months": {"m-2026-10": [{"arena": "부산사직체육관", "as": 103, "away": "lg", "d": "2026-10-03", "home": "kcc", "hs": 68, "t": "14:00"}, {"arena": "고양소노아레나", "as": 73, "away": "kogas", "d": "2026-10-03", "home": "sono", "hs": 82, "t": "14:00"}, {"arena": "안양 정관장 아레나", "as": 85, "away": "mobis", "d": "2026-10-03", "home": "jkj", "hs": 88, "t": "16:30"}, {"arena": "원주DB프로미아레나", "as": 86, "away": "sono", "d": "2026-10-04", "home": "db", "hs": 95, "t": "14:00"}, {"arena": "수원 KT 소닉붐 아레나", "as": 81, "away": "samsung", "d": "2026-10-04", "home": "kt", "hs": 76, "t": "16:30"}, {"arena": "울산동천체육관", "as": 97, "away": "kcc", "d": "2026-10-05", "home": "mobis", "hs": 87, "t": "14:00"}, {"arena": "대구체육관", "as": 86, "away": "jkj", "d": "2026-10-05", "home": "kogas", "hs": 80, "t": "16:30"}, {"arena": "수원 KT 소닉붐 아레나", "as": 72, "away": "lg", "d": "2026-10-06", "home": "kt", "hs": 97, "t": "19:00"}, {"arena": "부산사직체육관", "as": 98, "away": "kogas", "d": "2026-10-07", "home": "kcc", "hs": 103, "t": "19:00"}, {"arena": "원주DB프로미아레나", "as": 96, "away": "lg", "d": "2026-10-08", "home": "db", "hs": 92, "t": "19:00"}, {"arena": "수원 KT 소닉붐 아레나", "as": 79, "away": "sono", "d": "2026-10-09", "home": "kt", "hs": 88, "t": "14:00"}, {"arena": "잠실학생체육관", "as": 58, "away": "jkj", "d": "2026-10-09", "home": "samsung", "hs": 66, "t": "16:30"}, {"arena": "부산사직체육관", "as": 85, "away": "db", "d": "2026-10-10", "home": "kcc", "hs": 79, "t": "14:00"}, {"arena": "울산동천체육관", "as": 81, "away": "kogas", "d": "2026-10-10", "home": "mobis", "hs": 75, "t": "16:30"}, {"arena": "안양 정관장 아레나", "as": 65, "away": "lg", "d": "2026-10-11", "home": "jkj", "hs": 88, "t": "14:00"}, {"arena": "잠실학생체육관", "as": 81, "away": "sono", "d": "2026-10-11", "home": "samsung", "hs": 82, "t": "14:00"}, {"arena": "부산사직체육관", "as": 87, "away": "kt", "d": "2026-10-11", "home": "kcc", "hs": 81, "t": "16:30"}, {"arena": "울산동천체육관", "as": 89, "away": "db", "d": "2026-10-12", "home": "mobis", "hs": 99, "t": "19:00"}, {"arena": "안양 정관장 아레나", "as": 81, "away": "sono", "d": "2026-10-13", "home": "jkj", "hs": 85, "t": "19:00"}, {"arena": "대구체육관", "as": 69, "away": "kt", "d": "2026-10-14", "home": "kogas", "hs": 82, "t": "19:00"}, {"arena": "잠실학생체육관", "as": 86, "away": "lg", "d": "2026-10-15", "home": "samsung", "hs": 93, "t": "19:00"}, {"arena": "고양소노아레나", "as": 82, "away": "mobis", "d": "2026-10-16", "home": "sono", "hs": 95, "t": "19:00"}, {"arena": "안양 정관장 아레나", "as": 69, "away": "kt", "d": "2026-10-17", "home": "jkj", "hs": 89, "t": "14:00"}, {"arena": "원주DB프로미아레나", "as": 95, "away": "samsung", "d": "2026-10-17", "home": "db", "hs": 92, "t": "14:00"}, {"arena": "대구체육관", "as": 75, "away": "lg", "d": "2026-10-17", "home": "kogas", "hs": 85, "t": "16:30"}, {"arena": "잠실학생체육관", "as": 87, "away": "sono", "d": "2026-10-18", "home": "sk", "hs": 81, "t": "14:00"}, {"arena": "수원 KT 소닉붐 아레나", "as": 96, "away": "mobis", "d": "2026-10-18", "home": "kt", "hs": 80, "t": "14:00"}, {"arena": "안양 정관장 아레나", "as": 74, "away": "kcc", "d": "2026-10-18", "home": "jkj", "hs": 81, "t": "16:30"}, {"arena": "원주DB프로미아레나", "as": 78, "away": "kogas", "d": "2026-10-19", "home": "db", "hs": 104, "t": "19:00"}, {"arena": "잠실학생체육관", "as": 76, "away": "jkj", "d": "2026-10-20", "home": "sk", "hs": 84, "t": "19:00"}, {"arena": "잠실학생체육관", "as": 86, "away": "kcc", "d": "2026-10-21", "home": "samsung", "hs": 97, "t": "19:00"}, {"arena": "울산동천체육관", "as": 88, "away": "lg", "d": "2026-10-22", "home": "mobis", "hs": 83, "t": "19:00"}, {"arena": "수원 KT 소닉붐 아레나", "as": 102, "away": "db", "d": "2026-10-23", "home": "kt", "hs": 95, "t": "19:00"}, {"arena": "잠실학생체육관", "as": 85, "away": "lg", "d": "2026-10-24", "home": "sk", "hs": 86, "t": "14:00"}, {"arena": "울산동천체육관", "as": 91, "away": "samsung", "d": "2026-10-24", "home": "mobis", "hs": 71, "t": "16:30"}, {"arena": "고양소노아레나", "as": 96, "away": "kcc", "d": "2026-10-24", "home": "sono", "hs": 97, "t": "16:30"}, {"arena": "잠실학생체육관", "as": 79, "away": "kt", "d": "2026-10-25", "home": "sk", "hs": 90, "t": "14:00"}, {"arena": "안양 정관장 아레나", "as": 95, "away": "db", "d": "2026-10-25", "home": "jkj", "hs": 93, "t": "14:00"}, {"arena": "대구체육관", "as": 76, "away": "samsung", "d": "2026-10-25", "home": "kogas", "hs": 68, "t": "16:30"}, {"arena": "고양소노아레나", "as": 109, "away": "lg", "d": "2026-10-26", "home": "sono", "hs": 107, "t": "19:00"}, {"arena": "잠실학생체육관", "as": 87, "away": "kcc", "d": "2026-10-27", "home": "sk", "hs": 96, "t": "19:00"}, {"arena": "대구체육관", "as": 90, "away": "db", "d": "2026-10-28", "home": "kogas", "hs": 95, "t": "19:00"}, {"arena": "울산동천체육관", "as": 89, "away": "kcc", "d": "2026-10-29", "home": "mobis", "hs": 96, "t": "19:00"}, {"arena": "고양소노아레나", "as": 95, "away": "samsung", "d": "2026-10-30", "home": "sono", "hs": 87, "t": "19:00"}, {"arena": "부산사직체육관", "as": 74, "away": "db", "d": "2026-10-31", "home": "kcc", "hs": 90, "t": "14:00"}, {"arena": "안양 정관장 아레나", "as": 92, "away": "kt", "d": "2026-10-31", "home": "jkj", "hs": 90, "t": "14:00"}, {"arena": "대구체육관", "as": 67, "away": "mobis", "d": "2026-10-31", "home": "kogas", "hs": 94, "t": "16:30"}], "m-2026-11": [{"arena": "고양소노아레나", "as": 103, "away": "kt", "d": "2026-11-01", "home": "sono", "hs": 96, "t": "14:00"}, {"arena": "창원체육관", "as": 104, "away": "db", "d": "2026-11-01", "home": "lg", "hs": 98, "t": "14:00"}, {"arena": "잠실학생체육관", "as": 90, "away": "sk", "d": "2026-11-01", "home": "samsung", "hs": 76, "t": "16:30"}, {"arena": "대구체육관", "as": 77, "away": "jkj", "d": "2026-11-02", "home": "kogas", "hs": 71, "t": "19:00"}, {"arena": "부산사직체육관", "as": 102, "away": "sono", "d": "2026-11-03", "home": "kcc", "hs": 105, "t": "19:00"}, {"arena": "잠실학생체육관", "as": 82, "away": "kogas", "d": "2026-11-04", "home": "sk", "hs": 76, "t": "19:00"}, {"arena": "울산동천체육관", "as": 81, "away": "samsung", "d": "2026-11-05", "home": "mobis", "hs": 76, "t": "19:00"}, {"arena": "안양 정관장 아레나", "as": 79, "away": "sk", "d": "2026-11-06", "home": "jkj", "hs": 83, "t": "19:00"}, {"arena": "창원체육관", "as": 85, "away": "sono", "d": "2026-11-07", "home": "lg", "hs": 86, "t": "14:00"}, {"arena": "원주DB프로미아레나", "as": 76, "away": "samsung", "d": "2026-11-07", "home": "db", "hs": 84, "t": "14:00"}, {"arena": "수원 KT 소닉붐 아레나", "as": 81, "away": "kogas", "d": "2026-11-07", "home": "kt", "hs": 92, "t": "16:30"}, {"arena": "잠실학생체육관", "as": 65, "away": "db", "d": "2026-11-08", "home": "sk", "hs": 81, "t": "14:00"}, {"arena": "울산동천체육관", "as": 91, "away": "jkj", "d": "2026-11-08", "home": "mobis", "hs": 85, "t": "14:00"}, {"arena": "창원체육관", "as": 84, "away": "kcc", "d": "2026-11-08", "home": "lg", "hs": 74, "t": "16:30"}, {"arena": "잠실학생체육관", "as": 78, "away": "kt", "d": "2026-11-09", "home": "samsung", "hs": 85, "t": "19:00"}, {"arena": "울산동천체육관", "as": 86, "away": "sono", "d": "2026-11-10", "home": "mobis", "hs": 79, "t": "19:00"}, {"arena": "창원체육관", "as": 72, "away": "sk", "d": "2026-11-11", "home": "lg", "hs": 101, "t": "19:00"}, {"arena": "대구체육관", "as": 88, "away": "sono", "d": "2026-11-12", "home": "kogas", "hs": 87, "t": "19:00"}, {"arena": "원주DB프로미아레나", "as": 83, "away": "kt", "d": "2026-11-13", "home": "db", "hs": 94, "t": "19:00"}, {"arena": "부산사직체육관", "as": 70, "away": "sk", "d": "2026-11-14", "home": "kcc", "hs": 75, "t": "14:00"}, {"arena": "창원체육관", "as": 79, "away": "mobis", "d": "2026-11-14", "home": "lg", "hs": 78, "t": "14:00"}, {"arena": "잠실학생체육관", "as": 87, "away": "jkj", "d": "2026-11-14", "home": "samsung", "hs": 80, "t": "16:30"}, {"arena": "고양소노아레나", "as": 83, "away": "db", "d": "2026-11-15", "home": "sono", "hs": 89, "t": "14:00"}, {"arena": "창원체육관", "as": 81, "away": "kt", "d": "2026-11-15", "home": "lg", "hs": 83, "t": "16:30"}, {"arena": "부산사직체육관", "as": 77, "away": "kogas", "d": "2026-11-15", "home": "kcc", "hs": 80, "t": "16:30"}, {"arena": "잠실학생체육관", "as": 76, "away": "mobis", "d": "2026-11-16", "home": "sk", "hs": 92, "t": "19:00"}, {"arena": "원주DB프로미아레나", "as": 82, "away": "jkj", "d": "2026-11-17", "home": "db", "hs": 77, "t": "19:00"}, {"arena": "잠실학생체육관", "as": 88, "away": "lg", "d": "2026-11-18", "home": "samsung", "hs": 94, "t": "19:00"}, {"arena": "안양 정관장 아레나", "as": 82, "away": "kcc", "d": "2026-11-19", "home": "jkj", "hs": 86, "t": "19:00"}, {"arena": "수원 KT 소닉붐 아레나", "as": 75, "away": "sk", "d": "2026-11-19", "home": "kt", "hs": 85, "t": "19:00"}], "m-2026-12": [{"arena": "고양소노아레나", "as": 73, "away": "sk", "d": "2026-12-03", "home": "sono", "hs": 81, "t": "19:00"}, {"arena": "창원체육관", "as": 79, "away": "jkj", "d": "2026-12-03", "home": "lg", "hs": 82, "t": "19:00"}, {"arena": "부산사직체육관", "as": 94, "away": "samsung", "d": "2026-12-04", "home": "kcc", "hs": 93, "t": "19:00"}, {"arena": "수원 KT 소닉붐 아레나", "as": 69, "away": "mobis", "d": "2026-12-04", "home": "kt", "hs": 85, "t": "19:00"}, {"arena": "고양소노아레나", "as": 91, "away": "jkj", "d": "2026-12-05", "home": "sono", "hs": 68, "t": "14:00"}, {"arena": "창원체육관", "as": 73, "away": "kogas", "d": "2026-12-05", "home": "lg", "hs": 58, "t": "14:00"}, {"arena": "원주DB프로미아레나", "as": 82, "away": "sk", "d": "2026-12-05", "home": "db", "hs": 65, "t": "16:30"}, {"arena": "수원 KT 소닉붐 아레나", "as": 102, "away": "kcc", "d": "2026-12-06", "home": "kt", "hs": 101, "t": "14:00"}, {"arena": "대구체육관", "as": 69, "away": "samsung", "d": "2026-12-06", "home": "kogas", "hs": 82, "t": "14:00"}, {"arena": "원주DB프로미아레나", "as": 74, "away": "mobis", "d": "2026-12-06", "home": "db", "hs": 79, "t": "16:30"}, {"arena": "창원체육관", "as": 61, "away": "sk", "d": "2026-12-07", "home": "lg", "hs": 85, "t": "19:00"}, {"arena": "안양 정관장 아레나", "as": 70, "away": "mobis", "d": "2026-12-08", "home": "jkj", "hs": 86, "t": "19:00"}, {"arena": "잠실학생체육관", "as": 86, "away": "kcc", "d": "2026-12-09", "home": "samsung", "hs": 78, "t": "19:00"}, {"arena": "대구체육관", "as": 81, "away": "db", "d": "2026-12-10", "home": "kogas", "hs": 86, "t": "19:00"}, {"arena": "잠실학생체육관", "as": null, "away": "kcc", "d": "2026-12-11", "home": "sk", "hs": null, "t": "19:00"}, {"arena": "창원체육관", "as": null, "away": "mobis", "d": "2026-12-12", "home": "lg", "hs": null, "t": "14:00"}, {"arena": "안양 정관장 아레나", "as": null, "away": "sono", "d": "2026-12-12", "home": "jkj", "hs": null, "t": "14:00"}, {"arena": "잠실학생체육관", "as": null, "away": "db", "d": "2026-12-12", "home": "samsung", "hs": null, "t": "16:30"}, {"arena": "잠실학생체육관", "as": null, "away": "jkj", "d": "2026-12-13", "home": "sk", "hs": null, "t": "14:00"}, {"arena": "울산동천체육관", "as": null, "away": "kt", "d": "2026-12-13", "home": "mobis", "hs": null, "t": "14:00"}, {"arena": "부산사직체육관", "as": null, "away": "kogas", "d": "2026-12-13", "home": "kcc", "hs": null, "t": "16:30"}, {"arena": "창원체육관", "as": null, "away": "samsung", "d": "2026-12-14", "home": "lg", "hs": null, "t": "19:00"}, {"arena": "잠실학생체육관", "as": null, "away": "kt", "d": "2026-12-15", "home": "sk", "hs": null, "t": "19:00"}, {"arena": "부산사직체육관", "as": null, "away": "jkj", "d": "2026-12-16", "home": "kcc", "hs": null, "t": "19:00"}, {"arena": "울산동천체육관", "as": null, "away": "db", "d": "2026-12-17", "home": "mobis", "hs": null, "t": "19:00"}, {"arena": "잠실학생체육관", "as": null, "away": "sono", "d": "2026-12-18", "home": "samsung", "hs": null, "t": "19:00"}, {"arena": "부산사직체육관", "as": null, "away": "mobis", "d": "2026-12-19", "home": "kcc", "hs": null, "t": "14:00"}, {"arena": "잠실학생체육관", "as": null, "away": "db", "d": "2026-12-19", "home": "sk", "hs": null, "t": "14:00"}, {"arena": "수원 KT 소닉붐 아레나", "as": null, "away": "lg", "d": "2026-12-19", "home": "kt", "hs": null, "t": "16:30"}, {"arena": "안양 정관장 아레나", "as": null, "away": "kogas", "d": "2026-12-20", "home": "jkj", "hs": null, "t": "14:00"}, {"arena": "고양소노아레나", "as": null, "away": "sk", "d": "2026-12-20", "home": "sono", "hs": null, "t": "16:30"}, {"arena": "잠실학생체육관", "as": null, "away": "kt", "d": "2026-12-20", "home": "samsung", "hs": null, "t": "16:30"}, {"arena": "부산사직체육관", "as": null, "away": "lg", "d": "2026-12-21", "home": "kcc", "hs": null, "t": "19:00"}, {"arena": "잠실학생체육관", "as": null, "away": "mobis", "d": "2026-12-22", "home": "samsung", "hs": null, "t": "19:00"}, {"arena": "고양소노아레나", "as": null, "away": "kogas", "d": "2026-12-23", "home": "sono", "hs": null, "t": "19:00"}, {"arena": "부산사직체육관", "as": null, "away": "db", "d": "2026-12-24", "home": "kcc", "hs": null, "t": "19:00"}, {"arena": "수원 KT 소닉붐 아레나", "as": null, "away": "jkj", "d": "2026-12-24", "home": "kt", "hs": null, "t": "19:00"}, {"arena": "고양소노아레나", "as": null, "away": "mobis", "d": "2026-12-25", "home": "sono", "hs": null, "t": "14:00"}, {"arena": "창원체육관", "as": null, "away": "kogas", "d": "2026-12-25", "home": "lg", "hs": null, "t": "14:00"}, {"arena": "잠실학생체육관", "as": null, "away": "samsung", "d": "2026-12-25", "home": "sk", "hs": null, "t": "16:30"}, {"arena": "원주DB프로미아레나", "as": null, "away": "jkj", "d": "2026-12-26", "home": "db", "hs": null, "t": "14:00"}, {"arena": "수원 KT 소닉붐 아레나", "as": null, "away": "kcc", "d": "2026-12-26", "home": "kt", "hs": null, "t": "16:30"}, {"arena": "잠실학생체육관", "as": null, "away": "mobis", "d": "2026-12-27", "home": "sk", "hs": null, "t": "14:00"}, {"arena": "대구체육관", "as": null, "away": "samsung", "d": "2026-12-27", "home": "kogas", "hs": null, "t": "14:00"}, {"arena": "창원체육관", "as": null, "away": "sono", "d": "2026-12-27", "home": "lg", "hs": null, "t": "16:30"}, {"arena": "원주DB프로미아레나", "as": null, "away": "kt", "d": "2026-12-28", "home": "db", "hs": null, "t": "19:00"}, {"arena": "안양 정관장 아레나", "as": null, "away": "lg", "d": "2026-12-29", "home": "jkj", "hs": null, "t": "19:00"}, {"arena": "울산동천체육관", "as": null, "away": "kogas", "d": "2026-12-30", "home": "mobis", "hs": null, "t": "19:00"}, {"arena": "수원 KT 소닉붐 아레나", "as": null, "away": "sono", "d": "2026-12-31", "home": "kt", "hs": null, "t": "19:00"}, {"arena": "안양 정관장 아레나", "as": null, "away": "samsung", "d": "2026-12-31", "home": "jkj", "hs": null, "t": "22:00"}]}}
+{
+ "meta": {
+  "season": "2026-27",
+  "updatedAt": "2026-12-11 22:48"
+ },
+ "standings": {
+  "asOf": "2026-12-11",
+  "rows": [
+   {
+    "gb": 0,
+    "l": 5,
+    "rank": 1,
+    "team": "jkj",
+    "w": 14
+   },
+   {
+    "gb": 0.5,
+    "l": 5,
+    "rank": 2,
+    "team": "samsung",
+    "w": 13
+   },
+   {
+    "gb": 4,
+    "l": 8,
+    "rank": 3,
+    "team": "sk",
+    "w": 9
+   },
+   {
+    "gb": 4.5,
+    "l": 9,
+    "rank": 4,
+    "team": "kogas",
+    "w": 9
+   },
+   {
+    "gb": 5,
+    "l": 10,
+    "rank": 5,
+    "team": "lg",
+    "w": 9
+   },
+   {
+    "gb": 5,
+    "l": 10,
+    "rank": 5,
+    "team": "db",
+    "w": 9
+   },
+   {
+    "gb": 5.5,
+    "l": 11,
+    "rank": 7,
+    "team": "kcc",
+    "w": 9
+   },
+   {
+    "gb": 5.5,
+    "l": 10,
+    "rank": 8,
+    "team": "sono",
+    "w": 8
+   },
+   {
+    "gb": 5.5,
+    "l": 10,
+    "rank": 8,
+    "team": "kt",
+    "w": 8
+   },
+   {
+    "gb": 9.5,
+    "l": 14,
+    "rank": 10,
+    "team": "mobis",
+    "w": 4
+   }
+  ]
+ },
+ "news": {
+  "asOf": "2026-12-11",
+  "cold": [
+   {
+    "cold": "추격 중 5반칙 퇴장",
+    "date": "2026-12-10",
+    "last": {
+     "line": "19점 8리바 3어시",
+     "when": "12.10 @가스공사 패"
+    },
+    "name": "헨리 엘런슨",
+    "source": "톱스타뉴스",
+    "status": "5반칙 퇴장",
+    "story": "19점 8리바운드로 3쿼터 역전에 힘을 보탰지만 4쿼터 6분여를 남기고 5반칙으로 벤치로 물러났다. 골밑 기둥이 빠진 DB는 끝내 5점 차를 넘지 못해, 다음 삼성전에서 파울 관리가 숙제로 남았다.",
+    "team": "db",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298394"
+   },
+   {
+    "cold": "무릎 통증으로 들것에 실려",
+    "date": "2026-12-08",
+    "last": {
+     "line": "2쿼터 부상 이탈",
+     "when": "12.08 vs 현대모비스 승"
+    },
+    "name": "변준형",
+    "source": "점프볼",
+    "status": "부상 · 검진 예정",
+    "story": "현대모비스전 2쿼터 리바운드 다툼 중 동료와 부딪혀 무릎을 다쳤고 다시 코트에 서지 못했다. 9일 병원 검진 결과에 따라 결장 기간이 정해질 예정이라 큰 부상이 아니길 바라는 마음이다.",
+    "team": "jkj",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614780877373"
+   },
+   {
+    "cold": "허벅지 부상, 복귀 미뤄져",
+    "date": "2026-12-07",
+    "last": {
+     "line": "결장",
+     "when": "12.07 @LG 패"
+    },
+    "name": "에디 다니엘",
+    "source": "점프볼",
+    "status": "부상 · 재활 중",
+    "story": "LG 원정에도 안영준, 김형빈, 톨렌티노와 함께 명단에서 빠졌다. 주축이 대거 빠진 SK는 24점 차로 크게 졌고, 그의 복귀가 반등의 열쇠가 될 전망이다.",
+    "team": "sk",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614451964317"
+   },
+   {
+    "cold": "35점 뒤 5반칙 퇴장",
+    "date": "2026-12-06",
+    "last": {
+     "line": "35점 9리바",
+     "when": "12.06 vs KCC 패"
+    },
+    "name": "패리스 배스",
+    "source": "바스켓코리아",
+    "status": "5반칙 퇴장",
+    "story": "35점 9리바운드로 KCC를 몰아붙였지만, 1점 앞선 종료 39.8초 전 5반칙으로 물러났고 팀은 연장 끝에 1점 차로 졌다. 득점력은 여전한 만큼 파울 관리가 다음 과제다.",
+    "team": "kt",
+    "url": "https://basketkorea.com/news/newsview.php?ncode=1065595464303948"
+   },
+   {
+    "cold": "근육 이상, 조심스러운 기용",
+    "date": "2026-12-05",
+    "last": {
+     "line": "출전 시간 조절",
+     "when": "12.05 vs SK 패"
+    },
+    "name": "정효근",
+    "source": "점프볼",
+    "status": "컨디션 관리",
+    "story": "이규섭 감독이 근육 쪽에 이상이 있어 출전 시간을 조절하고 있다고 밝혔다. 3연패에 빠진 DB로선 6일 현대모비스전까지 몸 상태를 지켜봐야 한다.",
+    "team": "db",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065607740645249"
+   }
+  ],
+  "items": [
+   {
+    "date": "2026-12-11",
+    "kind": "경기",
+    "source": "점프볼",
+    "summary": "SK가 잠실 홈에서 KCC를 87-81로 이기고 9승 8패, 단독 3위로 올라섰다. 4쿼터 초반 66-66 동점을 내줬지만 약 6주 만에 돌아온 톨렌티노(21점)와 워니(25점 13리바운드)가 흐름을 되찾았고, 안영준도 복귀해 쐐기 속공을 넣었다. KCC는 3연승이 무산되며 9승 11패, 7위로 내려갔다.",
+    "teams": [
+     "sk",
+     "kcc",
+     "kogas"
+    ],
+    "title": "SK, 부상 복귀 두 주포와 KCC 꺾고 단독 3위",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065618402012601"
+   },
+   {
+    "date": "2026-12-11",
+    "kind": "부상",
+    "source": "점프볼",
+    "summary": "부상으로 빠져 있던 안영준과 톨렌티노가 KCC전에 함께 돌아왔다. 톨렌티노는 약 6주 만의 복귀전에서 21점을 올렸고, 안영준도 10점을 보탰다. 신인 고찬유는 이날 데뷔전에서 6점을 기록했다.",
+    "teams": [
+     "sk"
+    ],
+    "title": "SK 안영준·톨렌티노 나란히 코트 복귀",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065616902520286"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "경기",
+    "source": "톱스타뉴스",
+    "summary": "가스공사가 대구 홈에서 DB를 86-81로 누르고 9승 9패로 SK와 공동 3위가 됐다. 3쿼터 실책이 쏟아지며 역전을 허용했지만 라건아(25점 11리바운드)가 4쿼터를 지배했고, DB는 LG·KCC와 공동 5위로 밀렸다.",
+    "teams": [
+     "kogas",
+     "db",
+     "sk",
+     "lg",
+     "kcc"
+    ],
+    "title": "가스공사, DB 잡고 3연승·공동 3위",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298394"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "경기",
+    "source": "서플(이투데이)",
+    "summary": "KCC가 잠실 원정에서 삼성을 86-78로 꺾고 9승 10패, LG와 공동 5위가 됐다. 허훈 26점, 숀 롱 20점 16리바운드가 승리를 합작했고, 2연패에 빠진 삼성은 정관장에 0.5경기 뒤진 2위로 내려앉았다.",
+    "teams": [
+     "kcc",
+     "samsung",
+     "jkj",
+     "lg"
+    ],
+    "title": "KCC, 삼성 잡고 2연승…선두는 정관장",
+    "url": "https://supple.kr/news/cmxg3ism7iukfffe8kuoipaqt"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "경기",
+    "source": "뉴스1",
+    "summary": "정관장이 1쿼터부터 24-11로 앞서 나간 끝에 현대모비스를 86-70으로 눌렀다. 현대모비스전 10연승이자 2연승으로 14승 5패가 돼 삼성과 승차가 없어졌지만 승률에서 밀려 2위다. 현대모비스는 스펠맨이 빠진 채 4연패에 빠지며 최하위에 머물렀다.",
+    "teams": [
+     "jkj",
+     "mobis",
+     "samsung"
+    ],
+    "title": "정관장, 현대모비스 완파하고 선두 삼성과 승차 0",
+    "url": "https://www.news1.kr/sports/basketball/6380374"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "경기",
+    "source": "점프볼",
+    "summary": "LG가 창원 홈에서 SK를 85-61로 눌렀다. 굿윈 21점, 마레이 14점 14리바운드, 양준석·유기상이 3점 3개씩을 보탰고, LG는 9승 10패로 단독 5위가 됐다. 안영준·다니엘 등이 빠진 SK는 8승 8패로 DB와 공동 3위.",
+    "teams": [
+     "lg",
+     "sk",
+     "db"
+    ],
+    "title": "LG, 주축 빠진 SK 24점 차 완파",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614451964317"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "경기",
+    "source": "뉴스1",
+    "summary": "KCC가 수원에서 연장 끝에 KT를 102-101로 꺾고 2연패를 끊었다. 루이스 킹 35점, 허웅 23점, 허훈 14점 10어시스트가 힘을 모았고, 두 팀은 LG·소노와 함께 8승 10패 공동 6위가 됐다.",
+    "teams": [
+     "kcc",
+     "kt",
+     "lg",
+     "sono"
+    ],
+    "title": "KCC, 연장 접전 끝에 KT 1점 차 제압",
+    "url": "https://www.news1.kr/sports/basketball/6377656"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "경기",
+    "source": "천지일보",
+    "summary": "가스공사가 대구에서 삼성을 82-69로 눌렀다. 신인 이주영이 18점으로 깜짝 활약했고, 삼성은 13승 4패가 되며 2위 정관장과 승차가 0.5경기로 줄었다.",
+    "teams": [
+     "kogas",
+     "samsung",
+     "jkj",
+     "sk"
+    ],
+    "title": "가스공사, 선두 삼성 잡고 2연승",
+    "url": "https://www.newscj.com/news/articleView.html?idxno=3455135"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "경기",
+    "source": "강원일보",
+    "summary": "DB가 원주에서 현대모비스를 79-74로 이기고 3연패에서 벗어났다. 3쿼터 해먼즈의 연속 득점과 엘런슨의 막판 득점이 컸고, 현대모비스는 4승 13패로 최하위에 머물렀다.",
+    "teams": [
+     "db",
+     "mobis"
+    ],
+    "title": "DB, 현대모비스 꺾고 단독 4위",
+    "url": "https://kwnews.co.kr/article/20261206501216"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "경기",
+    "source": "스포츠경향",
+    "summary": "정관장이 고양 원정에서 91-68로 이기며 전날 패배를 바로 털어냈다. 변준형이 야투 9/10으로 21점을 올렸고, 13승 5패로 선두 삼성을 1경기 차로 쫓았다.",
+    "teams": [
+     "jkj",
+     "sono",
+     "samsung"
+    ],
+    "title": "정관장, 소노 4연승 끊고 23점 차 대승",
+    "url": "https://sports.khan.co.kr/article/202612051619003/"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "경기",
+    "source": "스페셜타임스",
+    "summary": "2점 뒤진 채 4쿼터를 맞은 SK가 DB를 82-65로 꺾었다. 워니 28점, 힉스 22점 12리바운드로 원정 연패를 끊었고, DB는 3연패에 빠졌다.",
+    "teams": [
+     "sk",
+     "db"
+    ],
+    "title": "SK, 4쿼터 26-7로 DB 뒤집고 단독 3위",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494561"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "경기",
+    "source": "스페셜타임스",
+    "summary": "가스공사가 창원에서 LG를 73-58로 제압했다. 알루마가 25점 10리바운드, 라건아가 12점 11리바운드로 골밑을 장악했고 LG는 공동 6위로 내려앉았다.",
+    "teams": [
+     "kogas",
+     "lg"
+    ],
+    "title": "가스공사, LG 원정서 3연패 탈출",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494561"
+   }
+  ],
+  "players": [
+   {
+    "date": "2026-12-11",
+    "hot": "25-13-8, 단독 3위 견인",
+    "label": "KCC전 양 팀 최다 득점",
+    "last": {
+     "line": "25점 13리바 8어시",
+     "when": "12.11 vs KCC 승"
+    },
+    "name": "자밀 워니",
+    "source": "점프볼",
+    "stat": "25",
+    "story": "KCC를 상대로 25점 13리바운드 8어시스트에 블록 3개까지 보태며 공수 양쪽에서 중심을 잡았다. 그의 꾸준함 덕에 SK는 5할 승률을 넘기고 단독 3위에 올랐다.",
+    "team": "sk",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065618402012601"
+   },
+   {
+    "date": "2026-12-11",
+    "hot": "6주 만의 복귀, 4쿼터 11점",
+    "label": "복귀전 득점",
+    "last": {
+     "line": "21점 3점슛 5/6",
+     "when": "12.11 vs KCC 승"
+    },
+    "name": "알빈 톨렌티노",
+    "source": "점프볼",
+    "stat": "21",
+    "story": "약 6주 공백을 깨고 돌아와 18분만 뛰고도 3점슛 5개로 21점을 올렸다. 66-66 동점이던 4쿼터에만 11점을 몰아쳐 KCC의 추격을 끊었다.",
+    "team": "sk",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065617455789253"
+   },
+   {
+    "date": "2026-12-11",
+    "hot": "데뷔전 4쿼터 4연속 득점",
+    "label": "데뷔전 득점",
+    "last": {
+     "line": "6점 1어시",
+     "when": "12.11 vs KCC 승"
+    },
+    "name": "고찬유",
+    "source": "마이데일리",
+    "stat": "6",
+    "story": "프로 첫 경기에서 23분 넘게 뛰며 허웅·허훈 수비를 맡았다. 동점 상황의 4쿼터에 자유투 포함 4연속 득점으로 다시 리드를 가져오는 데 앞장섰다.",
+    "team": "sk",
+    "url": "https://www.mydaily.co.kr/page/view/2026121119334819053"
+   },
+   {
+    "date": "2026-12-10",
+    "hot": "25-11, 쐐기 3점까지",
+    "label": "DB전 양 팀 최다 득점",
+    "last": {
+     "line": "25점 11리바 3어시 2스틸",
+     "when": "12.10 vs DB 승"
+    },
+    "name": "라건아",
+    "source": "톱스타뉴스",
+    "stat": "25",
+    "story": "DB가 3쿼터 16연속 득점으로 뒤집자 4쿼터 골밑 연속 득점으로 다시 달아났고, 종료 2분 37초 전 3점으로 승부를 갈랐다. 가스공사는 86-81로 이겨 3연승과 함께 공동 3위로 뛰어올랐다.",
+    "team": "kogas",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298394"
+   },
+   {
+    "date": "2026-12-10",
+    "hot": "1쿼터 11점, 신인의 기선제압",
+    "label": "DB전 팀 최다 어시스트",
+    "last": {
+     "line": "12점 7어시 4리바 2스틸",
+     "when": "12.10 vs DB 승"
+    },
+    "name": "이주영",
+    "source": "점프볼",
+    "stat": "7",
+    "story": "1쿼터에만 11점을 몰아치며 초반 리드를 만들었고, 경기 내내 7어시스트로 공격을 지휘했다. 데뷔 무렵 말을 듣지 않던 3점도 이날은 3개나 꽂혔다.",
+    "team": "kogas",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614731222935"
+   },
+   {
+    "date": "2026-12-09",
+    "hot": "3점 5방, 26점으로 잠실 정복",
+    "label": "이날 양 팀 최다 득점",
+    "last": {
+     "line": "26점 3점슛 5개",
+     "when": "12.09 @삼성 승"
+    },
+    "name": "허훈",
+    "source": "서플(이투데이)",
+    "stat": "26점",
+    "story": "잠실 원정에서 3점슛 5개를 섞어 양 팀 최다 26점을 올렸다. 4쿼터 초반 연속 외곽포로 16점 차를 만들며 닷새 전 대역전패를 되갚는 2연승을 이끌었다.",
+    "team": "kcc",
+    "url": "https://supple.kr/news/cmxg3ism7iukfffe8kuoipaqt"
+   },
+   {
+    "date": "2026-12-08",
+    "hot": "1쿼터 12점, 커리어 하이 18점",
+    "label": "개인 최다 득점 경신",
+    "last": {
+     "line": "18점 4리바 · 2점슛 7/7",
+     "when": "12.08 vs 현대모비스 승"
+    },
+    "name": "박정웅",
+    "source": "점프볼",
+    "stat": "18",
+    "story": "현대모비스전 1쿼터에만 12점을 몰아쳐 24-11 리드를 만들었고, 2점슛 7개를 모두 꽂으며 개인 한 경기 최다 득점을 새로 썼다. 정관장은 이 기세로 16점 차 완승을 거두고 선두 삼성과 승차를 지웠다.",
+    "team": "jkj",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065616158798766"
+   },
+   {
+    "date": "2026-12-08",
+    "hot": "홀로 지킨 골밑, 25점",
+    "label": "정관장전 양 팀 최다 득점",
+    "last": {
+     "line": "25점 9리바 2스틸 1블록",
+     "when": "12.08 @정관장 패"
+    },
+    "name": "제로드 존스",
+    "source": "점프볼",
+    "stat": "25",
+    "story": "스펠맨의 임시 계약이 끝나고 프림도 아직 돌아오지 못해 외국인 선수 혼자 뛰었지만 25점 9리바운드로 끝까지 버텼다. 팀은 졌어도 공수 양쪽에서 가장 바빴던 선수였다.",
+    "team": "mobis",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065615140824000"
+   },
+   {
+    "date": "2026-12-07",
+    "hot": "26분 21점, SK 대파 선봉",
+    "label": "SK전 팀 최다 득점",
+    "last": {
+     "line": "21점 3리바 · 3점 2개",
+     "when": "12.07 vs SK 승"
+    },
+    "name": "아치 굿윈",
+    "source": "점프볼",
+    "stat": "21",
+    "story": "26분만 뛰고 21점을 올리며 경기 초반부터 SK 수비를 흔들었다. LG는 24점 차 완승으로 2라운드를 마치고 단독 5위로 올라섰다.",
+    "team": "lg",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614451964317"
+   },
+   {
+    "date": "2026-12-06",
+    "hot": "3점 7방, 35점 폭격",
+    "label": "KT전 양 팀 최다 득점",
+    "last": {
+     "line": "35점 · 3점 7개",
+     "when": "12.06 @KT 승"
+    },
+    "name": "루이스 킹",
+    "source": "바스켓코리아",
+    "stat": "35",
+    "story": "KT 원정에서 3점슛 7개를 포함해 35점을 몰아치며 연장 승부의 주포 역할을 했다. 이틀 전 25점 차 역전패의 충격을 털어 낸 1점 차 승리의 일등 공신이다.",
+    "team": "kcc",
+    "url": "https://basketkorea.com/news/newsview.php?ncode=1065595464303948"
+   },
+   {
+    "date": "2026-12-06",
+    "hot": "연장 스틸, 해결사 귀환",
+    "label": "KT전 팀 2번째 득점",
+    "last": {
+     "line": "23점 · 연장 속공 스틸",
+     "when": "12.06 @KT 승"
+    },
+    "name": "허웅",
+    "source": "스포츠경향",
+    "stat": "23",
+    "story": "23점을 보태며 4쿼터 막판 역전 자유투 2개를 모두 넣었고, 연장에서는 스틸에 이은 속공으로 흐름을 잡았다. 동생 허훈과 함께 KCC의 2연패 탈출을 마무리했다.",
+    "team": "kcc",
+    "url": "https://sports.khan.co.kr/article/202612061702003/"
+   },
+   {
+    "date": "2026-12-06",
+    "hot": "33점으로 3연패 끊었다",
+    "label": "현대모비스전 양 팀 최다 득점",
+    "last": {
+     "line": "33점",
+     "when": "12.06 vs 현대모비스 승"
+    },
+    "name": "헨리 엘런슨",
+    "source": "루키",
+    "stat": "33",
+    "story": "현대모비스전에서 33점을 쏟아내며 골밑을 지배했고, 막판 결정적인 득점까지 책임졌다. DB는 79-74로 이기며 3연패를 끊고 단독 4위로 올라섰다.",
+    "team": "db",
+    "url": "http://www.rookie.co.kr/news/articleView.html?idxno=131896"
+   },
+   {
+    "date": "2026-12-05",
+    "hot": "야투 10개 중 9개, 소노 침몰",
+    "label": "소노전 팀 최다 득점",
+    "last": {
+     "line": "21점 7리바 6어시 · 야투 9/10",
+     "when": "12.05 @소노 승"
+    },
+    "name": "변준형",
+    "source": "스포츠경향",
+    "stat": "21",
+    "story": "소노 원정에서 3쿼터까지 던진 슛을 모두 넣으며 21점 7리바 6어시스트로 23점 차 대승을 지휘했다. 휴식기 이후 두 경기 연속 20점을 넘기며 정관장의 2위 수성을 이끌었다.",
+    "team": "jkj",
+    "url": "https://sports.khan.co.kr/article/202612051619003/"
+   },
+   {
+    "date": "2026-12-05",
+    "hot": "25-10, 3연패 끊은 해결사",
+    "label": "LG전 양 팀 최다 득점",
+    "last": {
+     "line": "25점 10리바",
+     "when": "12.05 @LG 승"
+    },
+    "name": "케베 알루마",
+    "source": "스포츠경향",
+    "stat": "25",
+    "story": "창원 원정에서 25점 10리바운드로 골밑과 외곽을 오가며 LG 수비를 흔들었다. 라건아와 함께 리바운드 싸움을 압도해 가스공사의 3연패 탈출을 책임졌다.",
+    "team": "kogas",
+    "url": "https://sports.khan.co.kr/article/202612051619003/"
+   }
+  ]
+ },
+ "months": {
+  "m-2026-10": [
+   {
+    "arena": "부산사직체육관",
+    "as": 103,
+    "away": "lg",
+    "d": "2026-10-03",
+    "home": "kcc",
+    "hs": 68,
+    "t": "14:00"
+   },
+   {
+    "arena": "고양소노아레나",
+    "as": 73,
+    "away": "kogas",
+    "d": "2026-10-03",
+    "home": "sono",
+    "hs": 82,
+    "t": "14:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": 85,
+    "away": "mobis",
+    "d": "2026-10-03",
+    "home": "jkj",
+    "hs": 88,
+    "t": "16:30"
+   },
+   {
+    "arena": "원주DB프로미아레나",
+    "as": 86,
+    "away": "sono",
+    "d": "2026-10-04",
+    "home": "db",
+    "hs": 95,
+    "t": "14:00"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": 81,
+    "away": "samsung",
+    "d": "2026-10-04",
+    "home": "kt",
+    "hs": 76,
+    "t": "16:30"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": 97,
+    "away": "kcc",
+    "d": "2026-10-05",
+    "home": "mobis",
+    "hs": 87,
+    "t": "14:00"
+   },
+   {
+    "arena": "대구체육관",
+    "as": 86,
+    "away": "jkj",
+    "d": "2026-10-05",
+    "home": "kogas",
+    "hs": 80,
+    "t": "16:30"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": 72,
+    "away": "lg",
+    "d": "2026-10-06",
+    "home": "kt",
+    "hs": 97,
+    "t": "19:00"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": 98,
+    "away": "kogas",
+    "d": "2026-10-07",
+    "home": "kcc",
+    "hs": 103,
+    "t": "19:00"
+   },
+   {
+    "arena": "원주DB프로미아레나",
+    "as": 96,
+    "away": "lg",
+    "d": "2026-10-08",
+    "home": "db",
+    "hs": 92,
+    "t": "19:00"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": 79,
+    "away": "sono",
+    "d": "2026-10-09",
+    "home": "kt",
+    "hs": 88,
+    "t": "14:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 58,
+    "away": "jkj",
+    "d": "2026-10-09",
+    "home": "samsung",
+    "hs": 66,
+    "t": "16:30"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": 85,
+    "away": "db",
+    "d": "2026-10-10",
+    "home": "kcc",
+    "hs": 79,
+    "t": "14:00"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": 81,
+    "away": "kogas",
+    "d": "2026-10-10",
+    "home": "mobis",
+    "hs": 75,
+    "t": "16:30"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": 65,
+    "away": "lg",
+    "d": "2026-10-11",
+    "home": "jkj",
+    "hs": 88,
+    "t": "14:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 81,
+    "away": "sono",
+    "d": "2026-10-11",
+    "home": "samsung",
+    "hs": 82,
+    "t": "14:00"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": 87,
+    "away": "kt",
+    "d": "2026-10-11",
+    "home": "kcc",
+    "hs": 81,
+    "t": "16:30"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": 89,
+    "away": "db",
+    "d": "2026-10-12",
+    "home": "mobis",
+    "hs": 99,
+    "t": "19:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": 81,
+    "away": "sono",
+    "d": "2026-10-13",
+    "home": "jkj",
+    "hs": 85,
+    "t": "19:00"
+   },
+   {
+    "arena": "대구체육관",
+    "as": 69,
+    "away": "kt",
+    "d": "2026-10-14",
+    "home": "kogas",
+    "hs": 82,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 86,
+    "away": "lg",
+    "d": "2026-10-15",
+    "home": "samsung",
+    "hs": 93,
+    "t": "19:00"
+   },
+   {
+    "arena": "고양소노아레나",
+    "as": 82,
+    "away": "mobis",
+    "d": "2026-10-16",
+    "home": "sono",
+    "hs": 95,
+    "t": "19:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": 69,
+    "away": "kt",
+    "d": "2026-10-17",
+    "home": "jkj",
+    "hs": 89,
+    "t": "14:00"
+   },
+   {
+    "arena": "원주DB프로미아레나",
+    "as": 95,
+    "away": "samsung",
+    "d": "2026-10-17",
+    "home": "db",
+    "hs": 92,
+    "t": "14:00"
+   },
+   {
+    "arena": "대구체육관",
+    "as": 75,
+    "away": "lg",
+    "d": "2026-10-17",
+    "home": "kogas",
+    "hs": 85,
+    "t": "16:30"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 87,
+    "away": "sono",
+    "d": "2026-10-18",
+    "home": "sk",
+    "hs": 81,
+    "t": "14:00"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": 96,
+    "away": "mobis",
+    "d": "2026-10-18",
+    "home": "kt",
+    "hs": 80,
+    "t": "14:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": 74,
+    "away": "kcc",
+    "d": "2026-10-18",
+    "home": "jkj",
+    "hs": 81,
+    "t": "16:30"
+   },
+   {
+    "arena": "원주DB프로미아레나",
+    "as": 78,
+    "away": "kogas",
+    "d": "2026-10-19",
+    "home": "db",
+    "hs": 104,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 76,
+    "away": "jkj",
+    "d": "2026-10-20",
+    "home": "sk",
+    "hs": 84,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 86,
+    "away": "kcc",
+    "d": "2026-10-21",
+    "home": "samsung",
+    "hs": 97,
+    "t": "19:00"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": 88,
+    "away": "lg",
+    "d": "2026-10-22",
+    "home": "mobis",
+    "hs": 83,
+    "t": "19:00"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": 102,
+    "away": "db",
+    "d": "2026-10-23",
+    "home": "kt",
+    "hs": 95,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 85,
+    "away": "lg",
+    "d": "2026-10-24",
+    "home": "sk",
+    "hs": 86,
+    "t": "14:00"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": 91,
+    "away": "samsung",
+    "d": "2026-10-24",
+    "home": "mobis",
+    "hs": 71,
+    "t": "16:30"
+   },
+   {
+    "arena": "고양소노아레나",
+    "as": 96,
+    "away": "kcc",
+    "d": "2026-10-24",
+    "home": "sono",
+    "hs": 97,
+    "t": "16:30"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 79,
+    "away": "kt",
+    "d": "2026-10-25",
+    "home": "sk",
+    "hs": 90,
+    "t": "14:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": 95,
+    "away": "db",
+    "d": "2026-10-25",
+    "home": "jkj",
+    "hs": 93,
+    "t": "14:00"
+   },
+   {
+    "arena": "대구체육관",
+    "as": 76,
+    "away": "samsung",
+    "d": "2026-10-25",
+    "home": "kogas",
+    "hs": 68,
+    "t": "16:30"
+   },
+   {
+    "arena": "고양소노아레나",
+    "as": 109,
+    "away": "lg",
+    "d": "2026-10-26",
+    "home": "sono",
+    "hs": 107,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 87,
+    "away": "kcc",
+    "d": "2026-10-27",
+    "home": "sk",
+    "hs": 96,
+    "t": "19:00"
+   },
+   {
+    "arena": "대구체육관",
+    "as": 90,
+    "away": "db",
+    "d": "2026-10-28",
+    "home": "kogas",
+    "hs": 95,
+    "t": "19:00"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": 89,
+    "away": "kcc",
+    "d": "2026-10-29",
+    "home": "mobis",
+    "hs": 96,
+    "t": "19:00"
+   },
+   {
+    "arena": "고양소노아레나",
+    "as": 95,
+    "away": "samsung",
+    "d": "2026-10-30",
+    "home": "sono",
+    "hs": 87,
+    "t": "19:00"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": 74,
+    "away": "db",
+    "d": "2026-10-31",
+    "home": "kcc",
+    "hs": 90,
+    "t": "14:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": 92,
+    "away": "kt",
+    "d": "2026-10-31",
+    "home": "jkj",
+    "hs": 90,
+    "t": "14:00"
+   },
+   {
+    "arena": "대구체육관",
+    "as": 67,
+    "away": "mobis",
+    "d": "2026-10-31",
+    "home": "kogas",
+    "hs": 94,
+    "t": "16:30"
+   }
+  ],
+  "m-2026-11": [
+   {
+    "arena": "고양소노아레나",
+    "as": 103,
+    "away": "kt",
+    "d": "2026-11-01",
+    "home": "sono",
+    "hs": 96,
+    "t": "14:00"
+   },
+   {
+    "arena": "창원체육관",
+    "as": 104,
+    "away": "db",
+    "d": "2026-11-01",
+    "home": "lg",
+    "hs": 98,
+    "t": "14:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 90,
+    "away": "sk",
+    "d": "2026-11-01",
+    "home": "samsung",
+    "hs": 76,
+    "t": "16:30"
+   },
+   {
+    "arena": "대구체육관",
+    "as": 77,
+    "away": "jkj",
+    "d": "2026-11-02",
+    "home": "kogas",
+    "hs": 71,
+    "t": "19:00"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": 102,
+    "away": "sono",
+    "d": "2026-11-03",
+    "home": "kcc",
+    "hs": 105,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 82,
+    "away": "kogas",
+    "d": "2026-11-04",
+    "home": "sk",
+    "hs": 76,
+    "t": "19:00"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": 81,
+    "away": "samsung",
+    "d": "2026-11-05",
+    "home": "mobis",
+    "hs": 76,
+    "t": "19:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": 79,
+    "away": "sk",
+    "d": "2026-11-06",
+    "home": "jkj",
+    "hs": 83,
+    "t": "19:00"
+   },
+   {
+    "arena": "창원체육관",
+    "as": 85,
+    "away": "sono",
+    "d": "2026-11-07",
+    "home": "lg",
+    "hs": 86,
+    "t": "14:00"
+   },
+   {
+    "arena": "원주DB프로미아레나",
+    "as": 76,
+    "away": "samsung",
+    "d": "2026-11-07",
+    "home": "db",
+    "hs": 84,
+    "t": "14:00"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": 81,
+    "away": "kogas",
+    "d": "2026-11-07",
+    "home": "kt",
+    "hs": 92,
+    "t": "16:30"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 65,
+    "away": "db",
+    "d": "2026-11-08",
+    "home": "sk",
+    "hs": 81,
+    "t": "14:00"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": 91,
+    "away": "jkj",
+    "d": "2026-11-08",
+    "home": "mobis",
+    "hs": 85,
+    "t": "14:00"
+   },
+   {
+    "arena": "창원체육관",
+    "as": 84,
+    "away": "kcc",
+    "d": "2026-11-08",
+    "home": "lg",
+    "hs": 74,
+    "t": "16:30"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 78,
+    "away": "kt",
+    "d": "2026-11-09",
+    "home": "samsung",
+    "hs": 85,
+    "t": "19:00"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": 86,
+    "away": "sono",
+    "d": "2026-11-10",
+    "home": "mobis",
+    "hs": 79,
+    "t": "19:00"
+   },
+   {
+    "arena": "창원체육관",
+    "as": 72,
+    "away": "sk",
+    "d": "2026-11-11",
+    "home": "lg",
+    "hs": 101,
+    "t": "19:00"
+   },
+   {
+    "arena": "대구체육관",
+    "as": 88,
+    "away": "sono",
+    "d": "2026-11-12",
+    "home": "kogas",
+    "hs": 87,
+    "t": "19:00"
+   },
+   {
+    "arena": "원주DB프로미아레나",
+    "as": 83,
+    "away": "kt",
+    "d": "2026-11-13",
+    "home": "db",
+    "hs": 94,
+    "t": "19:00"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": 70,
+    "away": "sk",
+    "d": "2026-11-14",
+    "home": "kcc",
+    "hs": 75,
+    "t": "14:00"
+   },
+   {
+    "arena": "창원체육관",
+    "as": 79,
+    "away": "mobis",
+    "d": "2026-11-14",
+    "home": "lg",
+    "hs": 78,
+    "t": "14:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 87,
+    "away": "jkj",
+    "d": "2026-11-14",
+    "home": "samsung",
+    "hs": 80,
+    "t": "16:30"
+   },
+   {
+    "arena": "고양소노아레나",
+    "as": 83,
+    "away": "db",
+    "d": "2026-11-15",
+    "home": "sono",
+    "hs": 89,
+    "t": "14:00"
+   },
+   {
+    "arena": "창원체육관",
+    "as": 81,
+    "away": "kt",
+    "d": "2026-11-15",
+    "home": "lg",
+    "hs": 83,
+    "t": "16:30"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": 77,
+    "away": "kogas",
+    "d": "2026-11-15",
+    "home": "kcc",
+    "hs": 80,
+    "t": "16:30"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 76,
+    "away": "mobis",
+    "d": "2026-11-16",
+    "home": "sk",
+    "hs": 92,
+    "t": "19:00"
+   },
+   {
+    "arena": "원주DB프로미아레나",
+    "as": 82,
+    "away": "jkj",
+    "d": "2026-11-17",
+    "home": "db",
+    "hs": 77,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 88,
+    "away": "lg",
+    "d": "2026-11-18",
+    "home": "samsung",
+    "hs": 94,
+    "t": "19:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": 82,
+    "away": "kcc",
+    "d": "2026-11-19",
+    "home": "jkj",
+    "hs": 86,
+    "t": "19:00"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": 75,
+    "away": "sk",
+    "d": "2026-11-19",
+    "home": "kt",
+    "hs": 85,
+    "t": "19:00"
+   }
+  ],
+  "m-2026-12": [
+   {
+    "arena": "고양소노아레나",
+    "as": 73,
+    "away": "sk",
+    "d": "2026-12-03",
+    "home": "sono",
+    "hs": 81,
+    "t": "19:00"
+   },
+   {
+    "arena": "창원체육관",
+    "as": 79,
+    "away": "jkj",
+    "d": "2026-12-03",
+    "home": "lg",
+    "hs": 82,
+    "t": "19:00"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": 94,
+    "away": "samsung",
+    "d": "2026-12-04",
+    "home": "kcc",
+    "hs": 93,
+    "t": "19:00"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": 69,
+    "away": "mobis",
+    "d": "2026-12-04",
+    "home": "kt",
+    "hs": 85,
+    "t": "19:00"
+   },
+   {
+    "arena": "고양소노아레나",
+    "as": 91,
+    "away": "jkj",
+    "d": "2026-12-05",
+    "home": "sono",
+    "hs": 68,
+    "t": "14:00"
+   },
+   {
+    "arena": "창원체육관",
+    "as": 73,
+    "away": "kogas",
+    "d": "2026-12-05",
+    "home": "lg",
+    "hs": 58,
+    "t": "14:00"
+   },
+   {
+    "arena": "원주DB프로미아레나",
+    "as": 82,
+    "away": "sk",
+    "d": "2026-12-05",
+    "home": "db",
+    "hs": 65,
+    "t": "16:30"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": 102,
+    "away": "kcc",
+    "d": "2026-12-06",
+    "home": "kt",
+    "hs": 101,
+    "t": "14:00"
+   },
+   {
+    "arena": "대구체육관",
+    "as": 69,
+    "away": "samsung",
+    "d": "2026-12-06",
+    "home": "kogas",
+    "hs": 82,
+    "t": "14:00"
+   },
+   {
+    "arena": "원주DB프로미아레나",
+    "as": 74,
+    "away": "mobis",
+    "d": "2026-12-06",
+    "home": "db",
+    "hs": 79,
+    "t": "16:30"
+   },
+   {
+    "arena": "창원체육관",
+    "as": 61,
+    "away": "sk",
+    "d": "2026-12-07",
+    "home": "lg",
+    "hs": 85,
+    "t": "19:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": 70,
+    "away": "mobis",
+    "d": "2026-12-08",
+    "home": "jkj",
+    "hs": 86,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 86,
+    "away": "kcc",
+    "d": "2026-12-09",
+    "home": "samsung",
+    "hs": 78,
+    "t": "19:00"
+   },
+   {
+    "arena": "대구체육관",
+    "as": 81,
+    "away": "db",
+    "d": "2026-12-10",
+    "home": "kogas",
+    "hs": 86,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": 81,
+    "away": "kcc",
+    "d": "2026-12-11",
+    "home": "sk",
+    "hs": 87,
+    "t": "19:00"
+   },
+   {
+    "arena": "창원체육관",
+    "as": null,
+    "away": "mobis",
+    "d": "2026-12-12",
+    "home": "lg",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": null,
+    "away": "sono",
+    "d": "2026-12-12",
+    "home": "jkj",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": null,
+    "away": "db",
+    "d": "2026-12-12",
+    "home": "samsung",
+    "hs": null,
+    "t": "16:30"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": null,
+    "away": "jkj",
+    "d": "2026-12-13",
+    "home": "sk",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": null,
+    "away": "kt",
+    "d": "2026-12-13",
+    "home": "mobis",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": null,
+    "away": "kogas",
+    "d": "2026-12-13",
+    "home": "kcc",
+    "hs": null,
+    "t": "16:30"
+   },
+   {
+    "arena": "창원체육관",
+    "as": null,
+    "away": "samsung",
+    "d": "2026-12-14",
+    "home": "lg",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": null,
+    "away": "kt",
+    "d": "2026-12-15",
+    "home": "sk",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": null,
+    "away": "jkj",
+    "d": "2026-12-16",
+    "home": "kcc",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": null,
+    "away": "db",
+    "d": "2026-12-17",
+    "home": "mobis",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": null,
+    "away": "sono",
+    "d": "2026-12-18",
+    "home": "samsung",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": null,
+    "away": "mobis",
+    "d": "2026-12-19",
+    "home": "kcc",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": null,
+    "away": "db",
+    "d": "2026-12-19",
+    "home": "sk",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": null,
+    "away": "lg",
+    "d": "2026-12-19",
+    "home": "kt",
+    "hs": null,
+    "t": "16:30"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": null,
+    "away": "kogas",
+    "d": "2026-12-20",
+    "home": "jkj",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "고양소노아레나",
+    "as": null,
+    "away": "sk",
+    "d": "2026-12-20",
+    "home": "sono",
+    "hs": null,
+    "t": "16:30"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": null,
+    "away": "kt",
+    "d": "2026-12-20",
+    "home": "samsung",
+    "hs": null,
+    "t": "16:30"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": null,
+    "away": "lg",
+    "d": "2026-12-21",
+    "home": "kcc",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": null,
+    "away": "mobis",
+    "d": "2026-12-22",
+    "home": "samsung",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "고양소노아레나",
+    "as": null,
+    "away": "kogas",
+    "d": "2026-12-23",
+    "home": "sono",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "부산사직체육관",
+    "as": null,
+    "away": "db",
+    "d": "2026-12-24",
+    "home": "kcc",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": null,
+    "away": "jkj",
+    "d": "2026-12-24",
+    "home": "kt",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "고양소노아레나",
+    "as": null,
+    "away": "mobis",
+    "d": "2026-12-25",
+    "home": "sono",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "창원체육관",
+    "as": null,
+    "away": "kogas",
+    "d": "2026-12-25",
+    "home": "lg",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": null,
+    "away": "samsung",
+    "d": "2026-12-25",
+    "home": "sk",
+    "hs": null,
+    "t": "16:30"
+   },
+   {
+    "arena": "원주DB프로미아레나",
+    "as": null,
+    "away": "jkj",
+    "d": "2026-12-26",
+    "home": "db",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": null,
+    "away": "kcc",
+    "d": "2026-12-26",
+    "home": "kt",
+    "hs": null,
+    "t": "16:30"
+   },
+   {
+    "arena": "잠실학생체육관",
+    "as": null,
+    "away": "mobis",
+    "d": "2026-12-27",
+    "home": "sk",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "대구체육관",
+    "as": null,
+    "away": "samsung",
+    "d": "2026-12-27",
+    "home": "kogas",
+    "hs": null,
+    "t": "14:00"
+   },
+   {
+    "arena": "창원체육관",
+    "as": null,
+    "away": "sono",
+    "d": "2026-12-27",
+    "home": "lg",
+    "hs": null,
+    "t": "16:30"
+   },
+   {
+    "arena": "원주DB프로미아레나",
+    "as": null,
+    "away": "kt",
+    "d": "2026-12-28",
+    "home": "db",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": null,
+    "away": "lg",
+    "d": "2026-12-29",
+    "home": "jkj",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "울산동천체육관",
+    "as": null,
+    "away": "kogas",
+    "d": "2026-12-30",
+    "home": "mobis",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "수원 KT 소닉붐 아레나",
+    "as": null,
+    "away": "sono",
+    "d": "2026-12-31",
+    "home": "kt",
+    "hs": null,
+    "t": "19:00"
+   },
+   {
+    "arena": "안양 정관장 아레나",
+    "as": null,
+    "away": "samsung",
+    "d": "2026-12-31",
+    "home": "jkj",
+    "hs": null,
+    "t": "22:00"
+   }
+  ]
+ }
+}
