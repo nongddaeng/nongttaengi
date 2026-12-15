@@ -1,10 +1,10 @@
 {
  "meta": {
   "season": "2026-27",
-  "updatedAt": "2026-12-14 22:48"
+  "updatedAt": "2026-12-15 22:55"
  },
  "standings": {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "rows": [
    {
     "gb": 0,
@@ -21,17 +21,17 @@
     "w": 13
    },
    {
-    "gb": 3.5,
-    "l": 8,
+    "gb": 4,
+    "l": 9,
     "rank": 3,
-    "team": "sk",
+    "team": "kogas",
     "w": 10
    },
    {
     "gb": 4,
     "l": 9,
-    "rank": 4,
-    "team": "kogas",
+    "rank": 3,
+    "team": "sk",
     "w": 10
    },
    {
@@ -49,24 +49,24 @@
     "w": 10
    },
    {
+    "gb": 5.5,
+    "l": 11,
+    "rank": 7,
+    "team": "kt",
+    "w": 9
+   },
+   {
     "gb": 6,
     "l": 12,
-    "rank": 7,
+    "rank": 8,
     "team": "kcc",
     "w": 9
    },
    {
     "gb": 6,
     "l": 11,
-    "rank": 8,
+    "rank": 9,
     "team": "sono",
-    "w": 8
-   },
-   {
-    "gb": 6,
-    "l": 11,
-    "rank": 8,
-    "team": "kt",
     "w": 8
    },
    {
@@ -79,8 +79,18 @@
   ]
  },
  "news": {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "cold": [
+   {
+    "cold": "재부상 우려에 복귀 연기",
+    "date": "2026-12-15",
+    "name": "하윤기",
+    "source": "쿠키뉴스",
+    "status": "부상 · 복귀 연기",
+    "story": "19일 LG전 복귀가 거론됐지만 재부상 위험을 줄이려 훈련을 더 하기로 하면서 복귀가 12월 말로 미뤄졌다. 서두르지 않고 몸을 완전히 만든 뒤 돌아올 예정이다.",
+    "team": "kt",
+    "url": "https://www.kukinews.com/article/view/kuk202612150226"
+   },
    {
     "cold": "1옵션 외인, 무릎 재활 중",
     "date": "2026-12-11",
@@ -134,23 +144,22 @@
     "story": "현대모비스전 2쿼터 리바운드 다툼 중 동료와 부딪혀 무릎을 다쳤고 다시 코트에 서지 못했다. 9일 병원 검진 결과에 따라 결장 기간이 정해질 예정이라 큰 부상이 아니길 바라는 마음이다.",
     "team": "jkj",
     "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614780877373"
-   },
-   {
-    "cold": "허벅지 부상, 복귀 미뤄져",
-    "date": "2026-12-07",
-    "last": {
-     "line": "결장",
-     "when": "12.07 @LG 패"
-    },
-    "name": "에디 다니엘",
-    "source": "점프볼",
-    "status": "부상 · 재활 중",
-    "story": "LG 원정에도 안영준, 김형빈, 톨렌티노와 함께 명단에서 빠졌다. 주축이 대거 빠진 SK는 24점 차로 크게 졌고, 그의 복귀가 반등의 열쇠가 될 전망이다.",
-    "team": "sk",
-    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614451964317"
    }
   ],
   "items": [
+   {
+    "date": "2026-12-15",
+    "kind": "경기",
+    "source": "데일리스포츠한국",
+    "summary": "KT가 잠실 원정에서 SK를 92-75로 꺾고 9승 11패로 단독 7위에 올랐다. 배스가 46점 18리바운드로 시즌 최다 득점을 기록했고 포터가 더블더블로 힘을 보탰다. SK는 워니(25점)와 안영준(18점)이 분전했지만 홈 연승이 끊기며 가스공사와 공동 3위가 됐다.",
+    "teams": [
+     "kt",
+     "sk",
+     "kogas"
+    ],
+    "title": "KT, SK 완파하고 잠실 원정 7연패 탈출",
+    "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436745"
+   },
    {
     "date": "2026-12-14",
     "kind": "경기",
@@ -328,22 +337,24 @@
     ],
     "title": "KCC, 삼성 잡고 2연승…선두는 정관장",
     "url": "https://supple.kr/news/cmxg3ism7iukfffe8kuoipaqt"
-   },
-   {
-    "date": "2026-12-08",
-    "kind": "경기",
-    "source": "뉴스1",
-    "summary": "정관장이 1쿼터부터 24-11로 앞서 나간 끝에 현대모비스를 86-70으로 눌렀다. 현대모비스전 10연승이자 2연승으로 14승 5패가 돼 삼성과 승차가 없어졌지만 승률에서 밀려 2위다. 현대모비스는 스펠맨이 빠진 채 4연패에 빠지며 최하위에 머물렀다.",
-    "teams": [
-     "jkj",
-     "mobis",
-     "samsung"
-    ],
-    "title": "정관장, 현대모비스 완파하고 선두 삼성과 승차 0",
-    "url": "https://www.news1.kr/sports/basketball/6380374"
    }
   ],
   "players": [
+   {
+    "date": "2026-12-15",
+    "hot": "46점 18리바, 시즌 최다 폭발",
+    "label": "시즌 한 경기 최다 득점",
+    "last": {
+     "line": "46점 18리바",
+     "when": "12.15 @SK 승"
+    },
+    "name": "패리스 배스",
+    "source": "데일리스포츠한국",
+    "stat": "46",
+    "story": "잠실 원정에서 전반에만 25점을 몰아치는 등 46점 18리바운드로 올 시즌 리그 한 경기 최다 득점을 새로 썼다. 그의 활약 속에 KT는 SK를 17점 차로 꺾고 잠실 원정 7연패를 끊었다.",
+    "team": "kt",
+    "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436745"
+   },
    {
     "date": "2026-12-14",
     "hot": "26점 19리바, 골밑 지배",
@@ -462,21 +473,6 @@
     "stat": "22",
     "story": "최근 한 자릿수 득점에 머물던 아쉬움을 씻고 KT전 팀 내 최다 22점을 올렸다. 1쿼터부터 크게 앞선 현대모비스는 끝까지 리드를 지켜 5연패에서 벗어났다.",
     "team": "mobis",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300024"
-   },
-   {
-    "date": "2026-12-13",
-    "hot": "홀로 39점 고군분투",
-    "label": "13일 경기 최다 득점",
-    "last": {
-     "line": "39점 9리바",
-     "when": "12.13 @현대모비스 패"
-    },
-    "name": "패리스 배스",
-    "source": "톱스타뉴스",
-    "stat": "39",
-    "story": "울산 원정에서 39점 9리바운드를 쏟아내며 17점 차까지 벌어진 격차를 좁혔다. 끝내 역전에는 실패해 KT는 2연패에 빠졌다.",
-    "team": "kt",
     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300024"
    },
    {
@@ -1455,11 +1451,11 @@
    },
    {
     "arena": "잠실학생체육관",
-    "as": null,
+    "as": 92,
     "away": "kt",
     "d": "2026-12-15",
     "home": "sk",
-    "hs": null,
+    "hs": 75,
     "t": "19:00"
    },
    {
