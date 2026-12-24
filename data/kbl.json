@@ -1,49 +1,49 @@
 {
  "meta": {
   "season": "2026-27",
-  "updatedAt": "2026-12-23 22:55"
+  "updatedAt": "2026-12-24 22:49"
  },
  "standings": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "rows": [
    {
     "gb": 0,
     "l": 8,
     "rank": 1,
     "team": "jkj",
-    "w": 15
+    "w": 16
    },
    {
-    "gb": 0,
+    "gb": 0.5,
     "l": 8,
-    "rank": 1,
+    "rank": 2,
     "team": "samsung",
     "w": 15
    },
    {
-    "gb": 2,
+    "gb": 2.5,
     "l": 9,
     "rank": 3,
     "team": "sk",
     "w": 12
    },
    {
-    "gb": 2,
+    "gb": 2.5,
     "l": 10,
     "rank": 4,
     "team": "lg",
     "w": 13
    },
    {
-    "gb": 2.5,
-    "l": 9,
+    "gb": 3.5,
+    "l": 10,
     "rank": 5,
     "team": "kogas",
     "w": 11
    },
    {
-    "gb": 3.5,
-    "l": 11,
+    "gb": 4.5,
+    "l": 12,
     "rank": 6,
     "team": "db",
     "w": 11
@@ -53,24 +53,24 @@
     "l": 12,
     "rank": 7,
     "team": "sono",
-    "w": 9
+    "w": 10
    },
    {
     "gb": 5.5,
     "l": 14,
     "rank": 8,
     "team": "kcc",
-    "w": 10
+    "w": 11
    },
    {
-    "gb": 5.5,
-    "l": 13,
+    "gb": 6.5,
+    "l": 14,
     "rank": 9,
     "team": "kt",
     "w": 9
    },
    {
-    "gb": 9,
+    "gb": 9.5,
     "l": 17,
     "rank": 10,
     "team": "mobis",
@@ -79,8 +79,32 @@
   ]
  },
  "news": {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-24",
   "cold": [
+   {
+    "cold": "허벅지 통증으로 교체",
+    "date": "2026-12-24",
+    "name": "한승희",
+    "source": "스포츠경향",
+    "status": "부상 · 상태 확인 중",
+    "story": "KT전 2쿼터 중반 허벅지 통증을 느껴 코트를 떠났다. 부상자가 많은 정관장이라 정확한 상태 확인이 중요해졌는데, 큰 부상이 아니길 바란다.",
+    "team": "jkj",
+    "url": "https://sports.khan.co.kr/article/202612242107003/"
+   },
+   {
+    "cold": "마지막 3점이 빗나갔다",
+    "date": "2026-12-23",
+    "last": {
+     "line": "16점 6어시",
+     "when": "12.23 @소노 패"
+    },
+    "name": "이주영",
+    "source": "데일리스포츠한국",
+    "status": "아쉬운 막판",
+    "story": "1쿼터에만 12점을 넣으며 펄펄 날았지만 3쿼터 파울 트러블로 쉬어 가야 했고, 종료 16초 전 추격의 3점슛도 림을 외면했다. 팀의 5연승도 여기서 멈췄지만 신인다운 배짱은 충분히 보여 줬다.",
+    "team": "kogas",
+    "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437104"
+   },
    {
     "cold": "복귀 앞두고 발등 피로골절",
     "date": "2026-12-21",
@@ -136,16 +160,6 @@
     "url": "https://kukinews.com/article/view/kuk202612200041"
    },
    {
-    "cold": "길었던 재활, 끝이 보인다",
-    "date": "2026-12-20",
-    "name": "하윤기",
-    "source": "점프볼",
-    "status": "부상 · 복귀 임박",
-    "story": "복귀가 한 차례 미뤄졌지만 문경은 감독이 다음 주에는 돌아올 것으로 내다봤다. 2연패에 빠진 KT 골밑에 반가운 지원군이 될 전망이다.",
-    "team": "kt",
-    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065607541820502"
-   },
-   {
     "cold": "연장 15초 전 놓친 자유투",
     "date": "2026-12-19",
     "last": {
@@ -168,19 +182,83 @@
     "story": "DB전에서 넘어지며 팔꿈치 인대가 일부 찢어져 4주 진단을 받았다고 김상식 감독이 밝혔다. 경과를 지켜보며 복귀 시기를 정할 전망이다.",
     "team": "samsung",
     "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065607124149553"
-   },
-   {
-    "cold": "허벅지 근육 다쳐 4주 휴식",
-    "date": "2026-12-16",
-    "name": "문유현",
-    "source": "MK스포츠",
-    "status": "부상 · 4주 휴식",
-    "story": "KCC전 2쿼터 속공 득점 뒤 통증을 느껴 교체됐고, 허벅지 안쪽 근육 부분 파열 진단을 받았다. 4주가량 쉰 다음 재검진으로 복귀 시점을 정한다.",
-    "team": "jkj",
-    "url": "https://www.mksports.co.kr/news/sports/12237011"
    }
   ],
   "items": [
+   {
+    "date": "2026-12-24",
+    "kind": "경기",
+    "source": "데일리스포츠한국",
+    "summary": "정관장이 수원 원정에서 KT를 85-70으로 눌렀다. 박지훈이 22점, 새로 합류한 에르난데스가 21점 10리바운드를 올렸다. 16승 8패로 삼성을 반 경기 차로 제치고 단독 1위가 됐고, KT는 배스의 29점에도 3연패에 빠졌다. 발목 부상으로 두 달 쉰 하윤기도 이날 복귀했다.",
+    "teams": [
+     "jkj",
+     "kt",
+     "samsung"
+    ],
+    "title": "정관장, KT 꺾고 3연패 탈출…단독 선두",
+    "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437127"
+   },
+   {
+    "date": "2026-12-24",
+    "kind": "경기",
+    "source": "점프볼",
+    "summary": "KCC가 사직에서 DB를 101-84로 꺾고 2연패를 끊었다. 전반을 5점 뒤졌지만 4쿼터를 28-13으로 압도했고 허훈이 27점, 킹이 25점 11리바운드를 기록했다. KCC는 11승 14패로 8위를 지켰고, DB는 2연패로 11승 12패가 됐다.",
+    "teams": [
+     "kcc",
+     "db"
+    ],
+    "title": "KCC, 허훈 4쿼터 폭발로 DB 완파",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614478025972"
+   },
+   {
+    "date": "2026-12-24",
+    "kind": "기록",
+    "source": "제민일보",
+    "summary": "KCC 허웅이 DB전에 나서며 KBL 역대 64번째로 정규리그 500경기 출전을 채웠다. 이날 11점을 보태 기념 경기를 승리로 장식했다.",
+    "teams": [
+     "kcc",
+     "db"
+    ],
+    "title": "허웅, KBL 통산 500경기 출전",
+    "url": "https://www.jemin.com/news/articleView.html?idxno=854973"
+   },
+   {
+    "date": "2026-12-23",
+    "kind": "경기",
+    "source": "데일리스포츠한국",
+    "summary": "소노가 고양 홈에서 가스공사를 105-99로 이겼다. 이정현이 27점, 켐바오가 22점을 넣었고 막판 이재도의 3점으로 승부를 갈랐다. 소노는 10승 12패로 7위, 5연승이 끊긴 가스공사는 11승 10패로 5위다.",
+    "teams": [
+     "sono",
+     "kogas"
+    ],
+    "title": "소노, 난타전 끝 가스공사 6연승 저지",
+    "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437104"
+   },
+   {
+    "date": "2026-12-23",
+    "kind": "영입",
+    "source": "뉴스핌",
+    "summary": "발등 피로골절로 빠진 스카티 제임스의 대체 선수로 나지어 브룩스를 데려왔다. 2022-23시즌 라트비아 리그 플레이오프 MVP 출신의 213cm 센터로, 등록 당일 가스공사전에서 6점 4리바운드로 데뷔했다.",
+    "teams": [
+     "sono",
+     "kogas"
+    ],
+    "title": "소노, 제임스 대신 213cm 센터 브룩스 영입",
+    "url": "https://www.newspim.com/news/view/20261223001202"
+   },
+   {
+    "date": "2026-12-23",
+    "kind": "영입",
+    "source": "제민일보",
+    "summary": "정관장이 데이본 리드를 내보내고 지난 시즌 KCC 우승 멤버였던 208cm 빅맨 드완 에르난데스를 시즌 대체 선수로 영입했다. 무니·이대헌 등 골밑 부상 공백을 메우려는 선택으로, 그는 다음 날 KT전에서 바로 데뷔했다.",
+    "teams": [
+     "jkj",
+     "kcc",
+     "db"
+    ],
+    "title": "정관장, 리드와 결별하고 에르난데스 영입",
+    "url": "https://www.jemin.com/news/articleView.html?idxno=854635"
+   },
    {
     "date": "2026-12-22",
     "kind": "경기",
@@ -294,81 +372,114 @@
     ],
     "title": "SK, 17점 리드 날리고도 소노에 신승",
     "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065605248970035"
-   },
-   {
-    "date": "2026-12-20",
-    "kind": "부상",
-    "source": "점프볼",
-    "summary": "문경은 감독이 삼성전 뒤 하윤기가 다음 주에 돌아올 것이라고 밝혔다. 구체적인 복귀 경기는 아직 정해지지 않았다.",
-    "teams": [
-     "kt",
-     "samsung"
-    ],
-    "title": "KT 하윤기, 다음 주 복귀 예고",
-    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065607541820502"
-   },
-   {
-    "date": "2026-12-19",
-    "kind": "경기",
-    "source": "점프볼",
-    "summary": "LG가 수원에서 KT를 101-90으로 꺾고 12승 10패로 4위에 올랐다. 50-56으로 뒤진 채 맞은 3쿼터에 29점을 넣어 흐름을 바꿨고 유기상이 23점, 양홍석이 21점을 보탰다. KT는 배스가 37점을 넣고도 9승 12패, 9위로 내려갔다.",
-    "teams": [
-     "lg",
-     "kt"
-    ],
-    "title": "LG, KT 원정 역전승…4연승으로 4위 도약",
-    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065605251235773"
-   },
-   {
-    "date": "2026-12-19",
-    "kind": "경기",
-    "source": "스포츠경향",
-    "summary": "SK가 잠실 홈에서 DB를 연장 승부 끝에 85-83으로 이겼다. 4쿼터 64-76에서 13점을 내리 넣어 역전했고 11승 9패로 단독 3위가 됐다. 엘런슨이 개인 사정으로 빠진 DB는 알바노와 해먼즈가 25점씩 올렸지만 11승 11패가 됐다.",
-    "teams": [
-     "sk",
-     "db"
-    ],
-    "title": "SK, 12점 차 뒤집고 연장 끝에 DB 제압",
-    "url": "https://sports.khan.co.kr/article/202612191646003/"
-   },
-   {
-    "date": "2026-12-19",
-    "kind": "기록",
-    "source": "스포츠경향",
-    "summary": "자밀 워니가 DB전에서 26점 15리바운드 10어시스트를 기록했다. 개인 통산 10번째이자 올 시즌 두 번째 트리플더블로, 앨버트 화이트가 가진 KBL 정규리그 최다 기록과 같아졌다.",
-    "teams": [
-     "sk",
-     "db"
-    ],
-    "title": "워니, 통산 10호 트리플더블…역대 최다 타이",
-    "url": "https://sports.khan.co.kr/article/202612191711003/"
-   },
-   {
-    "date": "2026-12-19",
-    "kind": "경기",
-    "source": "톱스타뉴스",
-    "summary": "현대모비스가 사직에서 KCC를 96-80으로 눌렀다. 1쿼터를 10점 뒤졌지만 2쿼터에 33-13으로 압도했고 스펠맨이 3점슛 8개로 26점을 올렸다. 6승 16패로 여전히 최하위이며, KCC는 킹의 25점 18리바운드에도 10승 13패가 됐다.",
-    "teams": [
-     "mobis",
-     "kcc"
-    ],
-    "title": "현대모비스, KCC 잡고 원정 5연패 마감",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304893"
-   },
-   {
-    "date": "2026-12-17",
-    "kind": "부상",
-    "source": "MK스포츠",
-    "summary": "16일 KCC전에서 다친 문유현이 허벅지 안쪽 근육 부분 파열 진단을 받았다. 4주 휴식 뒤 재검진을 거칠 예정이다. 올 시즌 20경기 평균 10.2점 4.3어시스트를 기록하던 중이었다.",
-    "teams": [
-     "jkj",
-     "kcc"
-    ],
-    "title": "정관장 문유현, 허벅지 근육 파열로 4주 이탈",
-    "url": "https://www.mksports.co.kr/news/sports/12237011"
    }
   ],
   "players": [
+   {
+    "date": "2026-12-24",
+    "hot": "4쿼터 13점, 3점 6방 폭발",
+    "label": "DB전 양 팀 최다 득점",
+    "last": {
+     "line": "27점 6어시 3점 6개",
+     "when": "12.24 vs DB 승"
+    },
+    "name": "허훈",
+    "source": "점프볼",
+    "stat": "27",
+    "story": "78-78로 맞선 4쿼터에 어시스트와 점퍼, 연속 3점슛으로 흐름을 통째로 가져왔다. 혼자 27점을 넣어 KCC의 2연패를 끊고 크리스마스이브 홈 팬들에게 선물을 안겼다.",
+    "team": "kcc",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614478025972"
+   },
+   {
+    "date": "2026-12-24",
+    "hot": "25점 11리바 더블더블",
+    "label": "DB전 팀 내 2위 득점",
+    "last": {
+     "line": "25점 11리바 5어시 2스틸",
+     "when": "12.24 vs DB 승"
+    },
+    "name": "루이스 킹",
+    "source": "점프볼",
+    "stat": "25",
+    "story": "1쿼터부터 골밑을 공략해 기선을 잡았고, 4쿼터에는 허훈의 패스를 받는 컷인으로 역전의 물꼬를 텄다. 3점슛 3개까지 곁들인 더블더블로 DB를 17점 차로 눌렀다.",
+    "team": "kcc",
+    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614478025972"
+   },
+   {
+    "date": "2026-12-24",
+    "hot": "팀 최다 22점, 연패 끊었다",
+    "label": "KT전 팀 내 최다 득점",
+    "last": {
+     "line": "22점",
+     "when": "12.24 @KT 승"
+    },
+    "name": "박지훈",
+    "source": "데일리스포츠한국",
+    "stat": "22",
+    "story": "3쿼터 달아나는 득점을 책임지며 KT 추격을 끊어 냈다. 22점으로 팀 내 최다 득점을 올려 정관장의 3연패 탈출과 단독 선두 복귀를 이끌었다.",
+    "team": "jkj",
+    "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437127"
+   },
+   {
+    "date": "2026-12-24",
+    "hot": "합류 하루 만에 더블더블",
+    "label": "정관장 데뷔전 득점",
+    "last": {
+     "line": "21점 10리바",
+     "when": "12.24 @KT 승"
+    },
+    "name": "드완 에르난데스",
+    "source": "스포츠경향",
+    "stat": "21",
+    "story": "영입 발표 다음 날 데뷔전에서 21점 10리바운드를 올렸다. KT가 3점 차로 쫓아온 4쿼터에만 9점을 넣어 급한 불을 끄며 해결사 노릇을 했다.",
+    "team": "jkj",
+    "url": "https://sports.khan.co.kr/article/202612242107003/"
+   },
+   {
+    "date": "2026-12-24",
+    "hot": "29점 고군분투, 혼자선 벅찼다",
+    "label": "정관장전 양 팀 최다 득점",
+    "last": {
+     "line": "29점 · 5반칙",
+     "when": "12.24 vs 정관장 패"
+    },
+    "name": "배스",
+    "source": "스포츠경향",
+    "stat": "29",
+    "story": "선두 정관장을 상대로 양 팀 최다 29점을 올리며 홀로 버텼다. 하지만 종료 2분여 전 5반칙으로 물러났고 팀은 3연패에 빠졌다.",
+    "team": "kt",
+    "url": "https://sports.khan.co.kr/article/202612242107003/"
+   },
+   {
+    "date": "2026-12-23",
+    "hot": "27점, 루키와 맞대결 판정승",
+    "label": "가스공사전 양 팀 최다 득점",
+    "last": {
+     "line": "27점 3어시 3점 4개",
+     "when": "12.23 vs 한국가스공사 승"
+    },
+    "name": "이정현",
+    "source": "데일리스포츠한국",
+    "stat": "27",
+    "story": "양 팀이 전반에만 122점을 주고받은 난타전에서 3점 4개 포함 27점을 넣었다. 가스공사의 6연승을 막아 세우며 소노의 시즌 10승을 완성했다.",
+    "team": "sono",
+    "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437104"
+   },
+   {
+    "date": "2026-12-23",
+    "hot": "하프라인 버저비터에 자유투 3개",
+    "label": "가스공사전 팀 내 2위 득점",
+    "last": {
+     "line": "22점 7리바 3점 5개",
+     "when": "12.23 vs 한국가스공사 승"
+    },
+    "name": "케빈 켐바오",
+    "source": "데일리스포츠한국",
+    "stat": "22",
+    "story": "2쿼터 16-0 런을 이끌고 3쿼터 끝에는 장거리 버저비터를 꽂았다. 4쿼터 막판 얻은 자유투 3개를 모두 넣어 100-97 역전을 만들었다.",
+    "team": "sono",
+    "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437104"
+   },
    {
     "date": "2026-12-22",
     "hot": "종료 1초 전 동점 3점포",
@@ -381,21 +492,6 @@
     "source": "스타뉴스",
     "stat": "31",
     "story": "15점 차로 끌려가던 현대모비스전, 정규시간 1초를 남기고 동점 3점을 꽂아 경기를 연장으로 끌고 갔다. 연장에서도 골밑을 지키며 31점을 몰아쳐 삼성을 공동 선두로 올려놨다.",
-    "team": "samsung",
-    "url": "https://www.starnewskorea.com/sports/2026/12/22/2026122219054372932"
-   },
-   {
-    "date": "2026-12-22",
-    "hot": "던지면 들어간 3점 3방",
-    "label": "현대모비스전 3점슛",
-    "last": {
-     "line": "9점 3점슛 3/3",
-     "when": "12.22 vs 현대모비스 승"
-    },
-    "name": "이근휘",
-    "source": "스타뉴스",
-    "stat": "3/3",
-    "story": "4쿼터 막판 한 점 차로 따라붙는 3점에 이어 연장에서도 두 번이나 외곽을 터뜨렸다. 세 번 던져 세 번 모두 넣으며 대역전극의 숨은 주역이 됐다.",
     "team": "samsung",
     "url": "https://www.starnewskorea.com/sports/2026/12/22/2026122219054372932"
    },
@@ -445,21 +541,6 @@
     "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614855010919"
    },
    {
-    "date": "2026-12-21",
-    "hot": "29점으로 되살아난 골밑",
-    "label": "LG전 양 팀 최다 득점",
-    "last": {
-     "line": "29점 11리바 3블록",
-     "when": "12.21 vs LG 패"
-    },
-    "name": "숀 롱",
-    "source": "점프볼",
-    "stat": "29",
-    "story": "1쿼터에만 12점을 몰아치며 29점 11리바운드 3블록을 기록했다. 막판 재역전 덩크까지 꽂았지만 팀은 4점 차로 아쉽게 졌다.",
-    "team": "kcc",
-    "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065614855010919"
-   },
-   {
     "date": "2026-12-20",
     "hot": "개인 최다 22점, 역전 3점 두 방",
     "label": "정관장전 · 개인 최다 득점",
@@ -472,66 +553,6 @@
     "stat": "22",
     "story": "3쿼터 67-71에서 3점슛 두 개를 잇달아 꽂아 승부를 뒤집었다. 데뷔 후 가장 많은 22점으로 선두 정관장을 잡고 팀의 5연승에 앞장섰다.",
     "team": "kogas",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16305267"
-   },
-   {
-    "date": "2026-12-20",
-    "hot": "데뷔 4경기 연속 두 자릿수",
-    "label": "데뷔 4경기 평균 득점",
-    "last": {
-     "line": "13점 7어시",
-     "when": "12.20 @정관장 승"
-    },
-    "name": "이주영",
-    "source": "톱스타뉴스",
-    "stat": "16.5",
-    "story": "13점에 어시스트 7개를 곁들이면서 실책은 하나도 범하지 않았다. 신인답지 않은 경기 운영으로 13점 차 열세를 뒤집는 데 힘을 보탰다.",
-    "team": "kogas",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16305279"
-   },
-   {
-    "date": "2026-12-20",
-    "hot": "19점 11리바에 3블록까지",
-    "label": "KT전 블록슛",
-    "last": {
-     "line": "19점 11리바 5어시 3블록",
-     "when": "12.20 vs KT 승"
-    },
-    "name": "크리스 맥컬러",
-    "source": "스타뉴스",
-    "stat": "3",
-    "story": "칸터와 나란히 더블더블을 작성하고 블록슛 3개로 골밑도 지켰다. 2쿼터 종료 버저비터까지 넣어 전반 49-34 리드에 마침표를 찍었다.",
-    "team": "samsung",
-    "url": "https://www.starnewskorea.com/sports/2026/12/20/2026122018024685072"
-   },
-   {
-    "date": "2026-12-20",
-    "hot": "16번째 시도 만에 터진 첫 3점",
-    "label": "소노전 득점",
-    "last": {
-     "line": "7점 · 프로 첫 3점슛",
-     "when": "12.20 @소노 승"
-    },
-    "name": "고찬유",
-    "source": "바스켓코리아",
-    "stat": "7",
-    "story": "프로 첫 3점슛을 16번째 시도에서 성공시킨 데 이어, 종료 23초 전 중거리슛으로 소노를 따돌렸다. 17점 리드를 날린 SK를 승부처에서 구해 낸 신인이다.",
-    "team": "sk",
-    "url": "https://basketkorea.com/news/newsview.php?ncode=1065605069501156"
-   },
-   {
-    "date": "2026-12-20",
-    "hot": "부상 병동 속 홀로 29점",
-    "label": "가스공사전 양 팀 최다 득점",
-    "last": {
-     "line": "29점 12리바",
-     "when": "12.20 vs 한국가스공사 패"
-    },
-    "name": "라숀 토마스",
-    "source": "톱스타뉴스",
-    "stat": "29",
-    "story": "주축들이 줄줄이 빠진 가운데 29점 12리바운드로 골밑을 떠받쳤다. 팀은 역전패로 3연패에 빠졌지만 그의 더블더블은 빛났다.",
-    "team": "jkj",
     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16305267"
    },
    {
@@ -563,21 +584,6 @@
     "story": "사직 원정에서 3점슛 12개 중 8개를 적중시키며 양 팀에서 가장 많은 26점을 올렸다. 2쿼터 대역전의 중심에 서서 현대모비스의 원정 5연패를 끊어냈다.",
     "team": "mobis",
     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304893"
-   },
-   {
-    "date": "2026-12-18",
-    "hot": "3점 7방 30점, 에이스의 귀환",
-    "label": "삼성전 양 팀 최다 득점",
-    "last": {
-     "line": "30점 4리바 3점 7개",
-     "when": "12.18 @삼성 승"
-    },
-    "name": "이정현",
-    "source": "데일리스포츠한국",
-    "stat": "30",
-    "story": "잠실 원정에서 3점슛 7개를 포함해 30점을 쏟아부었다. 전반을 4점 뒤진 채 마친 소노는 3쿼터에 승부를 뒤집었고, 삼성이 쫓아온 4쿼터에도 그의 외곽포로 2연패를 끊었다.",
-    "team": "sono",
-    "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436873"
    }
   ]
  },
@@ -1588,29 +1594,29 @@
    },
    {
     "arena": "고양소노아레나",
-    "as": null,
+    "as": 99,
     "away": "kogas",
     "d": "2026-12-23",
     "home": "sono",
-    "hs": null,
+    "hs": 105,
     "t": "19:00"
    },
    {
     "arena": "부산사직체육관",
-    "as": null,
+    "as": 84,
     "away": "db",
     "d": "2026-12-24",
     "home": "kcc",
-    "hs": null,
+    "hs": 101,
     "t": "19:00"
    },
    {
     "arena": "수원 KT 소닉붐 아레나",
-    "as": null,
+    "as": 85,
     "away": "jkj",
     "d": "2026-12-24",
     "home": "kt",
-    "hs": null,
+    "hs": 70,
     "t": "19:00"
    },
    {
